@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the specific archived release."
+type: software
+title: "Ιστορικά Κρυπτογραφήματα"
+authors:
+  - family-names: "Tzortzakakis"
+    given-names: "Ioannis"
+abstract: "Educational web application for practising Greek upper-secondary history through cryptograms and explanatory feedback."
+repository-code: "https://github.com/itzortzak/ist-krypt"
+keywords:
+  - "history education"
+  - "cryptograms"
+  - "game-based learning"
