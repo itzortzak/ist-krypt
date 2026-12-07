@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ιστορικά Κρυπτογραφήματα v20</title><link rel="stylesheet" href="style.css"><style>
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ιστορικά Κρυπτογραφήματα</title><link rel="stylesheet" href="style.css"><style>
 .chapter-card .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;border:1px solid #d0d5d4;background:#e8f0e9;font-size:23px}
 .chapter-card:nth-child(2) .icon{background:#e6edf7;border-color:#c5d4e5}
 .chapter-card:nth-child(3) .icon{background:#f4e9d8;border-color:#dfcbb1}
@@ -88,7 +88,8 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
           <button class="btn secondary" id="revealBtn">Αποκάλυψη γράμματος</button>
         </div>
         
-          <div id="feedback"></div>
+          <p id="storageNotice" class="small" role="status" hidden>Η τοπική αποθήκευση δεν είναι διαθέσιμη. Η πρόοδος διατηρείται μόνο για την τρέχουσα συνεδρία.</p>
+          <div id="feedback" role="status" aria-live="polite"></div>
           <div id="quotePanel" class="feedback" style="display:none;margin-top:12px"></div>
           <div id="examPanel" class="feedback" style="display:none;margin-top:12px"></div>
 
