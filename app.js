@@ -3,6 +3,29 @@ const MAP = {"Α":"Μ","Β":"Π","Γ":"Τ","Δ":"Ρ","Ε":"Σ","Ζ":"Λ","Η":"�
 let puzzles = [];
 let currentPuzzle = null;
 let usedIds = new Set();
+let puzzleSolved = false;
+const STATS_KEY = 'ik_stats';
+const emptyStats = () => ({solved:0,correct:0,wrong:0,reveals:0,chapterSolved:{}});
+let sessionStats = emptyStats();
+let storageReady = false;
+let storageAvailable = true;
+function storageNotice(){
+  const notice = document.getElementById('storageNotice');
+  if(notice) notice.hidden = storageAvailable;
+}
+function cleanStats(value){
+  const out = emptyStats();
+  if(!value || typeof value !== 'object') return out;
+  for(const key of ['solved','correct','wrong','reveals']) {
+    if(Number.isSafeInteger(value[key]) && value[key] >= 0) out[key] = value[key];
+  }
+  if(value.chapterSolved && typeof value.chapterSolved === 'object') {
+    for(const [key,n] of Object.entries(value.chapterSolved)) {
+      if(!['__proto__','constructor','prototype'].includes(key) && Number.isSafeInteger(n) && n >= 0) out.chapterSolved[key] = n;
+    }
+  }
+  return out;
+}
 
 
 
@@ -20,15 +43,25 @@ function chapterIcon(chapter){
   }[chapter] || "📘";
 }
 function loadStats(){
-  try{
-    const stats = JSON.parse(localStorage.getItem("ik_stats")||'{"solved":0,"correct":0,"wrong":0,"reveals":0,"chapterSolved":{}}');
-    if(!stats.chapterSolved) stats.chapterSolved = {};
-    return stats;
-  }catch(e){
-    return {solved:0,correct:0,wrong:0,reveals:0,chapterSolved:{}};
+  if(!storageReady){
+    storageReady = true;
+    try{
+      const raw = localStorage.getItem(STATS_KEY);
+      if(raw) sessionStats = cleanStats(JSON.parse(raw));
+    }catch(e){ storageAvailable = false; }
   }
+  storageNotice();
+  return cleanStats(sessionStats);
 }
-function saveStats(stats){ localStorage.setItem("ik_stats", JSON.stringify(stats)); }
+function saveStats(stats){
+  sessionStats = cleanStats(stats);
+  storageReady = true;
+  try{
+    localStorage.setItem(STATS_KEY, JSON.stringify(sessionStats));
+    storageAvailable = true;
+  }catch(e){ storageAvailable = false; }
+  storageNotice();
+}
 function updateStatsUI(){
   const stats = loadStats();
   if(!document.getElementById("stat-solved")) return;
@@ -69,6 +102,9 @@ function filteredPuzzles(){
   );
 }
 function renderEmpty(){
+  puzzleSolved = false;
+  for(const id of ["checkBtn","hint1Btn","hint2Btn","revealBtn","answerInput"]) { const el=document.getElementById(id); if(el) el.disabled=true; }
+  for(const id of ["quotePanel","examPanel"]) { const el=document.getElementById(id); if(el){el.style.display="none";el.innerHTML="";} }
   document.getElementById("cipherText").textContent = "—";
   document.getElementById("meta").innerHTML = "";
   document.getElementById("answerInput").value = "";
@@ -76,6 +112,8 @@ function renderEmpty(){
 }
 function renderPuzzle(){
   if(!currentPuzzle) return;
+  puzzleSolved = false;
+  for(const id of ["checkBtn","hint1Btn","hint2Btn","revealBtn","answerInput"]) { const el=document.getElementById(id); if(el) el.disabled=false; }
   const ci = document.getElementById("chapterIcon"); if(ci) ci.textContent = chapterIcon(currentPuzzle.chapter);
   document.getElementById("cipherText").textContent = cipherGreek(currentPuzzle.answer);
   document.getElementById("meta").innerHTML = `
@@ -100,11 +138,17 @@ function pickPuzzle(){
   renderPuzzle();
 }
 function checkAnswer(){
-  if(!currentPuzzle) return;
-  const stats = loadStats();
+  if(!currentPuzzle || puzzleSolved) return;
   const user = normalizeText(document.getElementById("answerInput").value);
+  if(!user){
+    document.getElementById("feedback").textContent = "Γράψε πρώτα την απάντησή σου.";
+    return;
+  }
+  const stats = loadStats();
   const correct = normalizeText(currentPuzzle.answer);
-  if(user && user === correct){
+  if(user === correct){
+    puzzleSolved = true;
+    for(const id of ["checkBtn","hint1Btn","hint2Btn","revealBtn","answerInput"]) { const el=document.getElementById(id); if(el) el.disabled=true; }
     stats.solved += 1; stats.correct += 1;
     stats.chapterSolved[currentPuzzle.chapter] = (stats.chapterSolved[currentPuzzle.chapter] || 0) + 1;
     saveStats(stats); updateStatsUI();
@@ -127,22 +171,24 @@ function checkAnswer(){
   }
 }
 function showHint(level){
-  if(!currentPuzzle) return;
+  if(!currentPuzzle || puzzleSolved) return;
   const text = level===1 ? currentPuzzle.hint1 : currentPuzzle.hint2;
   document.getElementById("feedback").innerHTML = `<div class="feedback"><strong>Υπόδειξη ${level}:</strong> ${text}</div>`;
 }
 function revealLetter(){
-  if(!currentPuzzle) return;
+  if(!currentPuzzle || puzzleSolved) return;
   const answer = currentPuzzle.answer;
   const input = document.getElementById("answerInput");
   const cur = input.value || "";
   let i=0;
   while(i<answer.length && normalizeText(cur.slice(0,i+1))===normalizeText(answer.slice(0,i+1))) i++;
+  if(i>=answer.length) return;
   input.value = answer.slice(0, Math.min(i+1, answer.length));
   const stats = loadStats(); stats.reveals += 1; saveStats(stats);
 }
 function resetProgress(){
-  localStorage.removeItem("ik_stats");
+  if(!window.confirm("Να μηδενιστεί η αποθηκευμένη πρόοδος;")) return;
+  saveStats(emptyStats());
   updateStatsUI();
   document.getElementById("feedback").innerHTML = `<div class="feedback">Η πρόοδος μηδενίστηκε.</div>`;
 }
@@ -153,6 +199,7 @@ function applyQuickFilter(chapter){
   document.getElementById("game")?.scrollIntoView({behavior:"smooth", block:"start"});
 }
 function dailyPuzzle(){
+  if(!puzzles.length) return;
   const now = new Date();
   const start = new Date(now.getFullYear(),0,0);
   const day = Math.floor((now-start)/(1000*60*60*24));
