@@ -32,7 +32,10 @@ function cleanStats(value){
 function normalizeText(s){
   return (s||"").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[ς]/g,"Σ").replace(/[^A-ZΑ-Ω0-9 ]/g," ").replace(/\s+/g," ").trim();
 }
-function cipherGreek(text){ return [...text.toUpperCase()].map(ch => MAP[ch] || ch).join(""); }
+function cipherGreek(text){ return [...normalizeText(text)].map(ch => MAP[ch] || ch).join(""); }
+const difficultyLabels = {easy:"Εύκολο",medium:"Μέτριο",hard:"Δύσκολο"};
+function escapeHTML(value){ return String(value ?? "").replace(/[&<>"\x27]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","\x27":"&#39;"}[ch])); }
+function acceptsAnswer(puzzle,user){ return [puzzle.answer,...(puzzle.aliases || [])].some(v=>normalizeText(v)===user); }
 function chapterIcon(chapter){
   return {
     "Αγροτική οικονομία και αστικοποίηση":"🌾",
@@ -71,35 +74,44 @@ function updateStatsUI(){
   const total = stats.correct + stats.wrong;
   document.getElementById("stat-acc").textContent = total ? Math.round(stats.correct*100/total)+"%" : "—";
 }
-function populateFilters(){
-  const chapterSel = document.getElementById("chapterFilter");
-  const sectionSel = document.getElementById("sectionFilter");
-  const typeSel = document.getElementById("typeFilter");
-  if(!chapterSel) return;
-  const chapters = [...new Set(puzzles.map(p=>p.chapter))];
-  const sections = [...new Set(puzzles.map(p=>p.section))];
-  const types = [...new Set(puzzles.map(p=>p.type))];
-  chapterSel.innerHTML = '<option value="">Όλα τα κεφάλαια</option>' + chapters.map(v=>`<option>${v}</option>`).join("");
-  sectionSel.innerHTML = '<option value="">Όλες οι υποενότητες</option>' + sections.map(v=>`<option>${v}</option>`).join("");
-  typeSel.innerHTML = '<option value="">Όλοι οι τύποι</option>' + types.map(v=>`<option>${v}</option>`).join("");
+function optionsFor(id, values, placeholder){
+  const el=document.getElementById(id);
+  if(!el) return;
+  const previous=el.value;
+  el.innerHTML='<option value="">'+escapeHTML(placeholder)+'</option>'+values.map(v=>'<option value="'+escapeHTML(v)+'">'+escapeHTML(v)+'</option>').join("");
+  el.value=values.includes(previous)?previous:"";
 }
 function currentFilters(){
   return {
+    scope: document.getElementById("scopeFilter")?.value || "exam2027",
     chapter: document.getElementById("chapterFilter")?.value || "",
     section: document.getElementById("sectionFilter")?.value || "",
     type: document.getElementById("typeFilter")?.value || "",
-    difficulty: document.getElementById("difficultyFilter")?.value || "",
-    reviewedOnly: document.getElementById("reviewedOnly")?.checked ?? true
+    difficulty: document.getElementById("difficultyFilter")?.value || ""
   };
 }
+function scopePool(scope){ return puzzles.filter(p=>scope==="all" || p.exam2027===true); }
+function populateFilters(){
+  const f=currentFilters();
+  const pool=scopePool(f.scope);
+  optionsFor("chapterFilter",[...new Set(pool.map(p=>p.chapter))],"Όλα τα κεφάλαια");
+  const chapterPool=pool.filter(p=>!currentFilters().chapter || p.chapter===currentFilters().chapter);
+  optionsFor("sectionFilter",[...new Set(chapterPool.map(p=>p.section))],"Όλες οι υποενότητες");
+  const sectionPool=chapterPool.filter(p=>!currentFilters().section || p.section===currentFilters().section);
+  optionsFor("typeFilter",[...new Set(sectionPool.map(p=>p.type))],"Όλοι οι τύποι");
+}
 function filteredPuzzles(){
-  const f = currentFilters();
-  return puzzles.filter(p =>
+  const f=currentFilters();
+  return scopePool(f.scope).filter(p=>
     (!f.chapter || p.chapter===f.chapter) &&
     (!f.section || p.section===f.section) &&
     (!f.type || p.type===f.type) &&
     (!f.difficulty || p.difficulty===f.difficulty)
   );
+}
+function updatePoolCount(pool){
+  const el=document.getElementById("poolCount");
+  if(el) el.textContent=pool.length+" διαθέσιμα κρυπτογραφήματα";
 }
 function renderEmpty(){
   puzzleSolved = false;
@@ -117,10 +129,11 @@ function renderPuzzle(){
   const ci = document.getElementById("chapterIcon"); if(ci) ci.textContent = chapterIcon(currentPuzzle.chapter);
   document.getElementById("cipherText").textContent = cipherGreek(currentPuzzle.answer);
   document.getElementById("meta").innerHTML = `
-    <span class="badge">${currentPuzzle.chapter}</span>
-    <span class="badge">${currentPuzzle.section}</span>
-    <span class="badge">${currentPuzzle.type}</span>
-    <span class="badge">Δυσκολία: ${currentPuzzle.difficulty}</span>`;
+    <span class="badge">${escapeHTML(currentPuzzle.chapter)}</span>
+    <span class="badge">${escapeHTML(currentPuzzle.section)}</span>
+    <span class="badge">${escapeHTML(currentPuzzle.type)}</span>
+    <span class="badge">Δυσκολία: ${difficultyLabels[currentPuzzle.difficulty] || "—"}</span>
+    <span class="badge">${currentPuzzle.exam2027 ? "Πανελλαδικές 2027" : "Εμπλουτισμός εκτός εξεταστέας ύλης"}</span>`;
   document.getElementById("answerInput").value = "";
   document.getElementById("feedback").innerHTML = "";
   const qp = document.getElementById("quotePanel"); if(qp){qp.style.display="none"; qp.innerHTML="";}
@@ -128,6 +141,7 @@ function renderPuzzle(){
 }
 function pickPuzzle(){
   const pool = filteredPuzzles();
+  updatePoolCount(pool);
   const notice = document.getElementById("no-results");
   if(notice) notice.style.display = pool.length ? "none" : "block";
   if(!pool.length){ currentPuzzle = null; renderEmpty(); return; }
@@ -145,25 +159,25 @@ function checkAnswer(){
     return;
   }
   const stats = loadStats();
-  const correct = normalizeText(currentPuzzle.answer);
-  if(user === correct){
+  if(acceptsAnswer(currentPuzzle,user)){
     puzzleSolved = true;
     for(const id of ["checkBtn","hint1Btn","hint2Btn","revealBtn","answerInput"]) { const el=document.getElementById(id); if(el) el.disabled=true; }
     stats.solved += 1; stats.correct += 1;
     stats.chapterSolved[currentPuzzle.chapter] = (stats.chapterSolved[currentPuzzle.chapter] || 0) + 1;
     saveStats(stats); updateStatsUI();
-    document.getElementById("feedback").innerHTML = `<div class="feedback ok"><strong>Σωστά.</strong> Η λύση είναι: <b>${currentPuzzle.answer}</b>.<br><br>${currentPuzzle.explanation}</div>`;
+    document.getElementById("feedback").innerHTML = `<div class="feedback ok"><strong>Σωστά.</strong> Η λύση είναι: <b>${escapeHTML(currentPuzzle.answer)}</b>.<br><br>${escapeHTML(currentPuzzle.explanation)}</div>`;
     const qp = document.getElementById("quotePanel");
     if(qp){
       qp.style.display = "block";
       qp.className = "feedback study";
-      qp.innerHTML = `<strong>Σύντομη διατύπωση από τη σχολική ύλη:</strong><br>${currentPuzzle.quote || "—"}<br><br><span class="small">${currentPuzzle.source || ""}</span>`;
+      const bookLink = currentPuzzle.sourceUrl && currentPuzzle.sourceUrl.startsWith("https://ebooks.edu.gr/") ? currentPuzzle.sourceUrl : "";
+      qp.innerHTML = `<strong>Σχολική αναφορά (όχι αυτούσιο παράθεμα)</strong><br>${escapeHTML(currentPuzzle.section)} · σ. ${escapeHTML(currentPuzzle.sourcePages)}<br><span class="small">${escapeHTML(currentPuzzle.source)}</span>${bookLink ? `<br><a href="${escapeHTML(bookLink)}" target="_blank" rel="noopener noreferrer">Άνοιγμα σχολικού βιβλίου (PDF)</a>` : ""}`;
     }
     const ep = document.getElementById("examPanel");
     if(ep){
       ep.style.display = "block";
       ep.className = "feedback exam";
-      ep.innerHTML = `<strong>Σύνδεση με τύπο Πανελλαδικών:</strong> ${currentPuzzle.examType || "Σύντομη απάντηση"}<br><br><strong>Ερώτηση:</strong> ${currentPuzzle.examQuestion || ""}`;
+      ep.innerHTML = `<strong>${currentPuzzle.exam2027 ? "Ερώτηση επανάληψης – εξάσκηση για τις Πανελλαδικές" : "Ερώτηση εμπλουτισμού – εκτός εξεταστέας ύλης 2027"}</strong><br><span class="small">${escapeHTML(currentPuzzle.examType)} · Ενδεικτική, όχι επίσημο εξεταστικό θέμα</span><br><br>${escapeHTML(currentPuzzle.examQuestion)}`;
     }
   } else {
     stats.wrong += 1; saveStats(stats); updateStatsUI();
@@ -173,18 +187,19 @@ function checkAnswer(){
 function showHint(level){
   if(!currentPuzzle || puzzleSolved) return;
   const text = level===1 ? currentPuzzle.hint1 : currentPuzzle.hint2;
-  document.getElementById("feedback").innerHTML = `<div class="feedback"><strong>Υπόδειξη ${level}:</strong> ${text}</div>`;
+  document.getElementById("feedback").innerHTML = `<div class="feedback"><strong>Υπόδειξη ${level}:</strong> ${escapeHTML(text)}</div>`;
 }
 function revealLetter(){
   if(!currentPuzzle || puzzleSolved) return;
-  const answer = currentPuzzle.answer;
-  const input = document.getElementById("answerInput");
-  const cur = input.value || "";
+  const answer=normalizeText(currentPuzzle.answer);
+  const input=document.getElementById("answerInput");
+  const typed=normalizeText(input.value);
   let i=0;
-  while(i<answer.length && normalizeText(cur.slice(0,i+1))===normalizeText(answer.slice(0,i+1))) i++;
+  while(i<answer.length && i<typed.length && answer[i]===typed[i]) i++;
   if(i>=answer.length) return;
-  input.value = answer.slice(0, Math.min(i+1, answer.length));
-  const stats = loadStats(); stats.reveals += 1; saveStats(stats);
+  if(answer[i]===" ") i++;
+  input.value=answer.slice(0,Math.min(i+1,answer.length));
+  const stats=loadStats(); stats.reveals+=1; saveStats(stats);
 }
 function resetProgress(){
   if(!window.confirm("Να μηδενιστεί η αποθηκευμένη πρόοδος;")) return;
@@ -195,17 +210,25 @@ function resetProgress(){
 function applyQuickFilter(chapter){
   const c = document.getElementById("chapterFilter");
   if(c) c.value = chapter || "";
+  const section=document.getElementById("sectionFilter"); if(section) section.value="";
+  const type=document.getElementById("typeFilter"); if(type) type.value="";
+  const difficulty=document.getElementById("difficultyFilter"); if(difficulty) difficulty.value="";
+  populateFilters();
   pickPuzzle();
   document.getElementById("game")?.scrollIntoView({behavior:"smooth", block:"start"});
 }
 function dailyPuzzle(){
-  if(!puzzles.length) return;
-  const now = new Date();
-  const start = new Date(now.getFullYear(),0,0);
-  const day = Math.floor((now-start)/(1000*60*60*24));
-  currentPuzzle = puzzles[day % puzzles.length];
+  const pool=filteredPuzzles();
+  updatePoolCount(pool);
+  const notice=document.getElementById("no-results");
+  if(notice) notice.style.display=pool.length?"none":"block";
+  if(!pool.length){ currentPuzzle=null; renderEmpty(); return; }
+  const now=new Date();
+  const day=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000);
+  currentPuzzle=pool[((day%pool.length)+pool.length)%pool.length];
+  usedIds.add(currentPuzzle.id);
   renderPuzzle();
-  document.getElementById("game")?.scrollIntoView({behavior:"smooth", block:"start"});
+  document.getElementById("game")?.scrollIntoView({behavior:"smooth",block:"start"});
 }
 async function init(){
   try{
@@ -224,7 +247,8 @@ async function init(){
   populateFilters();
   updateStatsUI();
   pickPuzzle();
-  ["chapterFilter","sectionFilter","typeFilter","difficultyFilter"].forEach(id => document.getElementById(id)?.addEventListener("change", pickPuzzle));
+  ["scopeFilter","chapterFilter","sectionFilter"].forEach(id => document.getElementById(id)?.addEventListener("change", ()=>{populateFilters();pickPuzzle();}));
+  ["typeFilter","difficultyFilter"].forEach(id => document.getElementById(id)?.addEventListener("change", pickPuzzle));
   document.getElementById("newPuzzleBtn")?.addEventListener("click", pickPuzzle);
   document.getElementById("checkBtn")?.addEventListener("click", checkAnswer);
   document.getElementById("hint1Btn")?.addEventListener("click", ()=>showHint(1));

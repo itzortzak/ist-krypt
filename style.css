@@ -65,3 +65,10 @@ select,input[type="text"]{width:100%;padding:11px 12px;border-radius:12px;border
 
 .feedback.study{background:#f9f2e3;border-color:#d8c08e}
 .feedback.exam{background:#eef3fb;border-color:#bfd0ee}
+
+.feedback.study a,.page-header a{text-decoration:underline;text-underline-offset:.18em;color:#66451f}
+#poolCount{margin:8px 0 0}
+.panel,.exercise-head{min-width:0}
+.cipher{overflow-wrap:anywhere}
+.stats-card{padding:10px;min-width:0}
+@media (min-width:1041px){.filters .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
