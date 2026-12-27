@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ιστορικά Κρυπτογραφήματα</title><link rel="stylesheet" href="style.css"><style>
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ιστορικά Κρυπτογραφήματα</title><link rel="stylesheet" href="style.css?v=5"><style>
 .chapter-card .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;border:1px solid #d0d5d4;background:#e8f0e9;font-size:23px}
 .chapter-card:nth-child(2) .icon{background:#e6edf7;border-color:#c5d4e5}
 .chapter-card:nth-child(3) .icon{background:#f4e9d8;border-color:#dfcbb1}
@@ -20,7 +20,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
       <div class="hero-card">
         
         <h1>Αποκρυπτογράφησε την ύλη της Ιστορίας Προσανατολισμού</h1>
-        <p>Η εφαρμογή οργανώνεται στα πέντε βασικά κεφάλαια του βιβλίου και λειτουργεί ως εργαλείο επανάληψης. Περιλαμβάνει κρυπτογραφήματα για όρους, γεγονότα, πρόσωπα και θεσμούς, με υποδείξεις, αποκάλυψη γράμματος και σύντομη ιστορική επεξήγηση.</p>
+        <p>150 κρυπτογραφήματα για όρους, γεγονότα, πρόσωπα και θεσμούς. Επίλεξε την εξεταστέα ύλη των Πανελλαδικών του 2027 ή το ευρύτερο υλικό του σχολικού βιβλίου. Κάθε λύση συνοδεύεται από ιστορική επεξήγηση, σχολική αναφορά και ερώτηση επανάληψης.</p>
         <div class="hero-actions">
           <button class="btn primary" onclick="document.getElementById('game').scrollIntoView({behavior:'smooth'})">Έναρξη άσκησης</button>
           <button class="btn secondary" id="dailyBtn">Καθημερινό κρυπτογράφημα</button>
@@ -37,11 +37,11 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
   <section class="section">
     <h2>Γρήγορη πλοήγηση ανά κεφάλαιο</h2>
     <div class="chapter-grid">
-      <article class="chapter-card" data-chapter="Αγροτική οικονομία και αστικοποίηση"><div class="icon" aria-hidden="true">🌾</div><h3>Αγροτική οικονομία και αστικοποίηση</h3><p>τσιφλίκια, κολίγοι, αστικοποίηση, μεταφορές</p></article>
+      <article class="chapter-card" data-chapter="Αγροτική οικονομία και αστικοποίηση"><div class="icon" aria-hidden="true">🌾</div><h3>Αγροτική οικονομία και αστικοποίηση</h3><p>τσιφλίκια, κολλίγοι, εμπορική ναυτιλία, οικονομικές εξελίξεις</p></article>
       <article class="chapter-card" data-chapter="Πολιτικά κόμματα"><div class="icon" aria-hidden="true">🏛️</div><h3>Πολιτικά κόμματα</h3><p>ξενικά κόμματα, κοινοβουλευτισμός, δεδηλωμένη</p></article>
-      <article class="chapter-card" data-chapter="Προσφυγικό ζήτημα"><div class="icon" aria-hidden="true">🧳</div><h3>Προσφυγικό ζήτημα</h3><p>Λωζάννη, αποκατάσταση, συνοικισμοί</p></article>
-      <article class="chapter-card" data-chapter="Κρητικό ζήτημα"><div class="icon" aria-hidden="true">🛡️</div><h3>Κρητικό ζήτημα</h3><p>Κρητική Πολιτεία, Θέρισο, ένωση</p></article>
-      <article class="chapter-card" data-chapter="Παρευξείνιος Ελληνισμός"><div class="icon" aria-hidden="true">🌊</div><h3>Παρευξείνιος Ελληνισμός</h3><p>κοινότητες, παροικίες, εμπόριο, παιδεία</p></article>
+      <article class="chapter-card" data-chapter="Προσφυγικό ζήτημα"><div class="icon" aria-hidden="true">🧳</div><h3>Προσφυγικό ζήτημα</h3><p>Λοζάνη, ΕΑΠ, αποκατάσταση, συνοικισμοί</p></article>
+      <article class="chapter-card" data-chapter="Κρητικό ζήτημα"><div class="icon" aria-hidden="true">🛡️</div><h3>Κρητικό ζήτημα</h3><p>Κρητική Πολιτεία, επανάσταση του Θερίσου, ένωση</p></article>
+      <article class="chapter-card" data-chapter="Παρευξείνιος Ελληνισμός"><div class="icon" aria-hidden="true">🌊</div><h3>Παρευξείνιος Ελληνισμός</h3><p>παιδεία, οικονομία, Ποντιακή Δημοκρατία</p></article>
     </div>
   </section>
 
@@ -49,6 +49,9 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
     <div class="layout">
       <aside class="panel filters">
         <h2>Φίλτρα</h2>
+        <label for="scopeFilter">Εύρος ύλης</label>
+        <select id="scopeFilter"><option value="exam2027" selected>Πανελλαδικές 2027</option><option value="all">Όλο το διαθέσιμο υλικό</option></select>
+        <p class="small" id="poolCount" role="status" aria-live="polite"></p>
         <label for="chapterFilter">Κεφάλαιο</label>
         <select id="chapterFilter"></select>
         <label for="sectionFilter">Υποενότητα</label>
@@ -56,7 +59,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
         <label for="typeFilter">Τύπος άσκησης</label>
         <select id="typeFilter"></select>
         <label for="difficultyFilter">Δυσκολία</label>
-        <select id="difficultyFilter"><option value="">Όλες οι δυσκολίες</option><option value="easy">easy</option><option value="medium">medium</option><option value="hard">hard</option></select>
+        <select id="difficultyFilter"><option value="">Όλες οι δυσκολίες</option><option value="easy">Εύκολο</option><option value="medium">Μέτριο</option><option value="hard">Δύσκολο</option></select>
         <div class="actions" style="margin-top:12px">
           <button class="btn secondary" id="newPuzzleBtn">Νέο κρυπτογράφημα</button>
           <button class="btn ghost" id="resetBtn">Μηδενισμός προόδου</button>
@@ -99,11 +102,11 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 </main>
 
 <footer class="footer"><div class="container small">Ιστορικά Κρυπτογραφήματα · εκπαιδευτικό web app για GitHub Pages</div></footer>
-<script src="app.js"></script>
+<script src="app.js?v=5"></script>
 <details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>
-  <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 4</p>
+  <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 5</p>
   <p>Ανάκληση ιστορικών εννοιών και προσώπων με κρυπτογραφήματα και επεξηγηματική ανατροφοδότηση.</p>
-  <p>Τζωρτζακάκης, Ι. Κ. (2026). <cite>Ιστορικά Κρυπτογραφήματα</cite> (έκδοση 4) [Λογισμικό].</p>
+  <p>Τζωρτζακάκης, Ι. Κ. (2026). <cite>Ιστορικά Κρυπτογραφήματα</cite> (έκδοση 5) [Λογισμικό].</p>
   <p><a href="https://github.com/itzortzak/ist-krypt/releases">Αρχείο εκδόσεων</a> · <a href="https://doi.org/10.5281/zenodo.19628926">Προηγούμενη αρχειοθετημένη έκδοση</a> · <a href="https://github.com/itzortzak/ist-krypt/blob/main/info.html">Πηγές και τεκμηρίωση των γρίφων.</a></p>
 </details>
 </body></html>
