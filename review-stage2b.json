@@ -1,0 +1,1689 @@
+{
+  "date": "2026-12-31",
+  "stage": "2B και συμπλήρωση κάλυψης",
+  "base": "278f7b0e1590111836aa089dcf0cc9065ef92a6d",
+  "previousStage": "REVISION_STAGE2A.md",
+  "existingReviewed": 114,
+  "existingRevised": 65,
+  "existingRetained": 49,
+  "additionalEntries": 7,
+  "finalBank": 157,
+  "exam2027": 145,
+  "supplementary": 12,
+  "examSectionCount": 71,
+  "totalSectionCount": 80,
+  "method": "Επιμέλεια των υφιστάμενων λημμάτων κατά υποενότητα στην επίσημη διαδραστική έκδοση HTML· τα εύρη σελίδων των ήδη υπαρχόντων διατηρήθηκαν. Οι 7 νέες εγγραφές παραπέμπουν στις περιοχές των αντίστοιχων υποενοτήτων βάσει των περιεχομένων της έντυπης έκδοσης. Δεν αποτελεί ανεξάρτητη εξωτερική αξιολόγηση ή εξαντλητική κάλυψη κάθε λεπτομέρειας.",
+  "entries": [
+    {
+      "id": 81,
+      "sectionCode": "P-A1",
+      "sourcePages": "59–60",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html",
+      "answer": "πελατειακά δίκτυα",
+      "status": "revised",
+      "reason": "Διάκριση σχέσεων πατρωνίας από μεταγενέστερα κόμματα.",
+      "changes": {
+        "explanation": {
+          "before": "Οι προσωπικές σχέσεις προστασίας και εξάρτησης αποτελούσαν βασικό μηχανισμό κοινωνικής οργάνωσης και πολιτικής επιρροής κατά την οθωμανική περίοδο.",
+          "after": "Η ανασφάλεια απέναντι στην οθωμανική διοίκηση, η έλλειψη κοινωνικής πρόνοιας και ο ανταγωνισμός για την εξουσία ευνόησαν προσωπικές σχέσεις προστασίας και ανταλλαγής υπηρεσιών. Τα δίκτυα αυτά δεν ταυτίζονταν με τα μεταγενέστερα πολιτικά κόμματα."
+        }
+      }
+    },
+    {
+      "id": 16,
+      "sectionCode": "P-A3",
+      "sourcePages": "64–68",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html",
+      "answer": "αγγλικό κόμμα",
+      "status": "revised",
+      "reason": "Προσθήκη κοινωνικής βάσης και εξωτερικού προσανατολισμού.",
+      "changes": {
+        "explanation": {
+          "before": "Υποστήριζε την κοινοβουλευτική αντιπροσώπευση, τη διάκριση των εξουσιών και τη συγκρότηση οργανωμένου κράτους, αντλώντας πρότυπα από τη Βρετανία.",
+          "after": "Συσπείρωνε προκρίτους, στρατιωτικούς, λογίους και εμπόρους με εμπειρία της Δυτικής Ευρώπης. Επιδίωκε βρετανική στήριξη, κράτος δικαίου, αντιπροσωπευτική διακυβέρνηση και διάκριση των εξουσιών."
+        }
+      }
+    },
+    {
+      "id": 17,
+      "sectionCode": "P-A3",
+      "sourcePages": "64–68",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html",
+      "answer": "γαλλικό κόμμα",
+      "status": "revised",
+      "reason": "Σαφέστερη σύνδεση με την κοινωνική βάση και την απελευθέρωση του αλύτρωτου ελληνισμού.",
+      "changes": {
+        "explanation": {
+          "before": "Το γαλλικό κόμμα συνδέθηκε με τους αγωνιστές της Στερεάς Ελλάδας και με τις εθνικές διεκδικήσεις που διατύπωσε ο Κωλέττης.",
+          "after": "Υπό τον Κωλέττη συσπείρωσε αρχικά αρματολούς και κλέφτες της Στερεάς, αργότερα και ακτήμονες, μικροϊδιοκτήτες και αγωνιστές. Επιδίωκε την υλική αποκατάστασή τους και την ταχεία απελευθέρωση του αλύτρωτου ελληνισμού."
+        }
+      }
+    },
+    {
+      "id": 18,
+      "sectionCode": "P-A3",
+      "sourcePages": "64–68",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html",
+      "answer": "ρωσικό κόμμα",
+      "status": "revised",
+      "reason": "Εκκλησιαστική διάσταση και σχολική ονομασία ναπαίοι.",
+      "changes": {
+        "explanation": {
+          "before": "Το ρωσικό κόμμα προσέλκυε οπαδούς που θεωρούσαν την Ορθοδοξία θεμελιώδες στοιχείο της εθνικής ζωής και προσέβλεπαν στη βοήθεια της Ρωσίας.",
+          "after": "Έδινε πρωτεύουσα σημασία στην Ορθοδοξία και προσέβλεπε στη Ρωσία ως προστάτιδα των ορθοδόξων. Οι οπαδοί του, γνωστοί ως ναπαίοι, αντιτάχθηκαν στο αυτοκέφαλο της Εκκλησίας της Ελλάδας."
+        }
+      }
+    },
+    {
+      "id": 19,
+      "sectionCode": "P-A3",
+      "sourcePages": "64–68",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html",
+      "answer": "ξενικά κόμματα",
+      "status": "retained",
+      "reason": "Απόδοση κοινής ονομασίας χωρίς εξίσωση με ξένο έλεγχο.",
+      "changes": {}
+    },
+    {
+      "id": 97,
+      "sectionCode": "P-A3",
+      "sourcePages": "64–68",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html",
+      "answer": "Αλέξανδρος Μαυροκορδάτος",
+      "status": "revised",
+      "reason": "Ακριβέστερο διπλωματικό σκεπτικό.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Μαυροκορδάτος συνέδεσε τη συγκρότηση οργανωμένου κράτους με την αναζήτηση βρετανικής υποστήριξης και την προώθηση κοινοβουλευτικών αρχών.",
+          "after": "Ο ηγέτης του αγγλικού κόμματος επιδίωκε βρετανική συμπαράσταση στις ελληνικές εδαφικές διεκδικήσεις. Υποστήριζε επίσης τον περιορισμό της κρατικής εξουσίας και τη συγκρότηση κράτους δικαίου."
+        }
+      }
+    },
+    {
+      "id": 118,
+      "sectionCode": "P-A3",
+      "sourcePages": "64–68",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html",
+      "answer": "Ιωάννης Κωλέττης",
+      "status": "retained",
+      "reason": "Διατηρείται η τεκμηριωμένη σύνδεση με τη Μεγάλη Ιδέα.",
+      "changes": {}
+    },
+    {
+      "id": 20,
+      "sectionCode": "P-B1",
+      "sourcePages": "70–73",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html",
+      "answer": "επανάσταση της 3ης Σεπτεμβρίου",
+      "status": "retained",
+      "reason": "Η συνταγματική αλλαγή και η Εθνοσυνέλευση κατονομάζονται ορθά.",
+      "changes": {}
+    },
+    {
+      "id": 21,
+      "sectionCode": "P-B1",
+      "sourcePages": "70–73",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html",
+      "answer": "σύνταγμα του 1844",
+      "status": "revised",
+      "reason": "Εξειδίκευση δικαιωμάτων, εξουσιών και εκλογικής ρύθμισης.",
+      "changes": {
+        "explanation": {
+          "before": "Το σύνταγμα του 1844 εισήγαγε συνταγματικούς περιορισμούς στη μοναρχία, διατηρώντας παράλληλα διευρυμένες βασιλικές αρμοδιότητες.",
+          "after": "Κατοχυρώθηκαν, μεταξύ άλλων, η ισότητα έναντι του νόμου, η ελευθερία γνώμης και τύπου και η προστασία της ιδιοκτησίας. Ο βασιλιάς συμμετείχε στη νομοθετική εξουσία και διηύθυνε το κράτος και τον στρατό, ενώ οι πράξεις του απαιτούσαν υπουργική προσυπογραφή. Προβλέφθηκαν Βουλή και Γερουσία."
+        }
+      }
+    },
+    {
+      "id": 98,
+      "sectionCode": "P-B3",
+      "sourcePages": "75–76",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html",
+      "answer": "νέα γενιά",
+      "status": "revised",
+      "reason": "Εξηγούνται τα αίτια αλλαγής νοοτροπίας.",
+      "changes": {
+        "explanation": {
+          "before": "Η νέα γενιά διαμόρφωσε διαφορετικές αντιλήψεις για την πολιτική και συνέβαλε στην αμφισβήτηση της οθωνικής μοναρχίας.",
+          "after": "Η γενιά που δεν είχε βιώσει την Επανάσταση διαμορφώθηκε μέσα σε ταχείες οικονομικές, τεχνικές και κοινωνικές αλλαγές. Η αύξηση του αστικού πληθυσμού και η ευκολότερη ενημέρωση ενίσχυσαν την αμφισβήτηση της οθωνικής διακυβέρνησης."
+        }
+      }
+    },
+    {
+      "id": 22,
+      "sectionCode": "P-B4",
+      "sourcePages": "77–79",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html",
+      "answer": "βασιλευόμενη δημοκρατία",
+      "status": "revised",
+      "reason": "Προσθήκη συγκεκριμένων συνταγματικών διατάξεων.",
+      "changes": {
+        "explanation": {
+          "before": "Το σύνταγμα του 1864 καθιέρωσε νέο πολίτευμα με θεμέλιο τη λαϊκή κυριαρχία και ενίσχυσε τον κοινοβουλευτικό θεσμό.",
+          "after": "Το σύνταγμα του 1864 θεμελίωσε το πολίτευμα στη λαϊκή κυριαρχία, καθιέρωσε την άμεση, μυστική και καθολική ψηφοφορία των ανδρών και κατάργησε τη Γερουσία."
+        }
+      }
+    },
+    {
+      "id": 23,
+      "sectionCode": "P-B4",
+      "sourcePages": "77–79",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html",
+      "answer": "αρχή της δεδηλωμένης",
+      "status": "retained",
+      "reason": "Ορθός χρόνος και περιεχόμενο της δεδηλωμένης.",
+      "changes": {}
+    },
+    {
+      "id": 82,
+      "sectionCode": "P-B4",
+      "sourcePages": "77–79",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html",
+      "answer": "κοινοβουλευτική πλειοψηφία",
+      "status": "retained",
+      "reason": "Διευκρίνιση της σχέσης πλειοψηφίας και δεδηλωμένης.",
+      "changes": {}
+    },
+    {
+      "id": 90,
+      "sectionCode": "P-B4",
+      "sourcePages": "77–79",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html",
+      "answer": "Εθνοσυνέλευση του 1862–1864",
+      "status": "retained",
+      "reason": "Σωστή συνταγματική αναφορά μετά την έξωση του Όθωνα.",
+      "changes": {}
+    },
+    {
+      "id": 24,
+      "sectionCode": "P-C1",
+      "sourcePages": "80–82",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_4.html",
+      "answer": "Χαρίλαος Τρικούπης",
+      "status": "revised",
+      "reason": "Συγκεκριμενοποίηση του προγράμματος.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Τρικούπης προέκρινε εκσυγχρονισμό των θεσμών, ανάπτυξη των υποδομών και αποτελεσματικότερη διοίκηση. Η πολιτική του αντιπαρατέθηκε στο πρόγραμμα του Δηλιγιάννη.",
+          "after": "Το πρόγραμμα του Τρικούπη προέβλεπε εκσυγχρονισμό του κράτους, αξιοκρατία στη διοίκηση, ανάπτυξη των υποδομών και ενίσχυση της οικονομίας. Για τη χρηματοδότησή του επιβάρυνε τη φορολογία και κατέφυγε στον δανεισμό."
+        }
+      }
+    },
+    {
+      "id": 25,
+      "sectionCode": "P-C1",
+      "sourcePages": "80–82",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_4.html",
+      "answer": "Θεόδωρος Δηλιγιάννης",
+      "status": "revised",
+      "reason": "Διάκριση από την πολιτική Τρικούπη και αποφυγή γενικής διατύπωσης.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Δηλιγιάννης υποστήριζε πολιτική διαφορετική από εκείνη του Τρικούπη, με έμφαση στη μείωση των φόρων, στην κοινωνική δικαιοσύνη και στην προστασία της μικρής ιδιοκτησίας.",
+          "after": "Ο Δηλιγιάννης πρόβαλλε την κοινωνική δικαιοσύνη, τη μείωση των φόρων και την προστασία των ασθενέστερων στρωμάτων. Αντιτασσόταν στην πολιτική του Τρικούπη και στην κερδοσκοπία."
+        }
+      }
+    },
+    {
+      "id": 26,
+      "sectionCode": "P-C1",
+      "sourcePages": "80–82",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_4.html",
+      "answer": "δικομματισμός",
+      "status": "revised",
+      "reason": "Συγκεκριμένη εκλογική ένδειξη εδραίωσης.",
+      "changes": {
+        "explanation": {
+          "before": "Στο τελευταίο τέταρτο του 19ου αιώνα δύο μεγάλα κόμματα συγκέντρωσαν το μεγαλύτερο μέρος της κοινοβουλευτικής εκπροσώπησης.",
+          "after": "Η καθιέρωση της δεδηλωμένης ευνόησε τη συγκρότηση μεγάλων κομματικών σχηματισμών. Στις εκλογές του 1884 τα κόμματα Τρικούπη και Δηλιγιάννη συγκέντρωσαν το μεγαλύτερο μέρος των εδρών."
+        }
+      }
+    },
+    {
+      "id": 71,
+      "sectionCode": "P-C2",
+      "sourcePages": "82–84",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_4.html",
+      "answer": "κομματική οργάνωση",
+      "status": "retained",
+      "reason": "Διατήρηση της περιγραφής της αρχηγοκεντρικής οργάνωσης.",
+      "changes": {}
+    },
+    {
+      "id": 27,
+      "sectionCode": "P-C3",
+      "sourcePages": "84–88",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_4.html",
+      "answer": "στρατιωτικό κίνημα στο Γουδί",
+      "status": "retained",
+      "reason": "Ορθή διάκριση μεταρρυθμιστικών αιτημάτων από στρατιωτική κυβέρνηση.",
+      "changes": {}
+    },
+    {
+      "id": 28,
+      "sectionCode": "P-C3",
+      "sourcePages": "84–88",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_4.html",
+      "answer": "Στρατιωτικός Σύνδεσμος",
+      "status": "retained",
+      "reason": "Σωστός χαρακτήρας και στόχος του Συνδέσμου.",
+      "changes": {}
+    },
+    {
+      "id": 29,
+      "sectionCode": "P-D1",
+      "sourcePages": "89–92",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_5.html",
+      "answer": "Ελευθέριος Βενιζέλος",
+      "status": "revised",
+      "reason": "Προσδιορισμός του μετριοπαθούς μεταρρυθμιστικού προγράμματος.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Βενιζέλος προώθησε αναθεώρηση του συντάγματος και νομοθετικές μεταρρυθμίσεις, επιδιώκοντας εκσυγχρονισμό του κράτους.",
+          "after": "Το 1910 υποστήριξε την αναθεώρηση του ισχύοντος συντάγματος, όχι τη θέσπιση νέου. Επιδίωξε την κοινωνική γαλήνη, την ανακούφιση των ασθενέστερων στρωμάτων, την αποτελεσματική διοίκηση και την ενίσχυση της εθνικής άμυνας."
+        }
+      }
+    },
+    {
+      "id": 30,
+      "sectionCode": "P-D1",
+      "sourcePages": "89–92",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_5.html",
+      "answer": "κόμμα των Φιλελευθέρων",
+      "status": "revised",
+      "reason": "Αποφεύγεται η απόλυτη ρήξη με τις παλιές πρακτικές.",
+      "changes": {
+        "explanation": {
+          "before": "Το κόμμα των Φιλελευθέρων υποστήριξε τον εκσυγχρονισμό και την αναδιοργάνωση του κράτους, υπερβαίνοντας τις παλαιές πολιτικές πρακτικές.",
+          "after": "Οι Φιλελεύθεροι ιδρύθηκαν το 1910 ως φορέας του μεταρρυθμιστικού προγράμματος του Βενιζέλου. Μετά την εκλογική επικράτησή τους τον Νοέμβριο του 1910 προώθησαν τη συνταγματική αναθεώρηση και εκτεταμένες νομοθετικές αλλαγές."
+        }
+      }
+    },
+    {
+      "id": 72,
+      "sectionCode": "P-D1",
+      "sourcePages": "89–92",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_5.html",
+      "answer": "αναθεώρηση του συντάγματος",
+      "status": "revised",
+      "reason": "Ακριβείς διατάξεις αντί γενικής αναφοράς στα δικαιώματα.",
+      "changes": {
+        "explanation": {
+          "before": "Η αναθεώρηση του 1911 ενίσχυσε την προστασία δικαιωμάτων και περιέλαβε ρυθμίσεις για τον εκσυγχρονισμό του κρατικού μηχανισμού.",
+          "after": "Το 1911 τροποποιήθηκαν 53 μη θεμελιώδεις συνταγματικές διατάξεις. Οι αλλαγές αφορούσαν τη διάκριση των εξουσιών, το ασυμβίβαστο του βουλευτικού αξιώματος με ορισμένες ιδιότητες και τη μονιμότητα δικαστικών και δημοσίων υπαλλήλων."
+        }
+      }
+    },
+    {
+      "id": 119,
+      "sectionCode": "P-D2",
+      "sourcePages": "92–93",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_5.html",
+      "answer": "αντιβενιζελικά κόμματα",
+      "status": "revised",
+      "reason": "Συγκεκριμένη διαφοροποίηση αντιβενιζελικών.",
+      "changes": {
+        "explanation": {
+          "before": "Τα αντιβενιζελικά κόμματα αντιπολιτεύονταν τις επιλογές των Φιλελευθέρων. Το θεοτοκικό είχε τη μεγαλύτερη εκλογική βάση μεταξύ τους πριν από την κρίση του 1915.",
+          "after": "Τα αντιβενιζελικά κόμματα είχαν συντηρητικότερο προσανατολισμό. Το ραλλικό, το Εθνικό Κόμμα του Μαυρομιχάλη και το θεοτοκικό διακρίνονταν ως προς τις επιδιώξεις και την κοινωνική τους στήριξη."
+        }
+      }
+    },
+    {
+      "id": 120,
+      "sectionCode": "P-D3",
+      "sourcePages": "93",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_5.html",
+      "answer": "Κοινωνιολογική Εταιρεία",
+      "status": "revised",
+      "reason": "Ακριβέστερη απόδοση του κοινωνικού προγράμματος.",
+      "changes": {
+        "explanation": {
+          "before": "Η Κοινωνιολογική Εταιρεία υποστήριξε την κοινωνική δικαιοσύνη, την αναμόρφωση της οικονομίας και τη συνταγματική μεταβολή. Τα μέλη της ίδρυσαν το Λαϊκό Κόμμα το 1910.",
+          "after": "Επιδίωκε ίσες ευκαιρίες, κοινωνικοποίηση της παραγωγής και διανομή αγαθών με γνώμονα τις ανάγκες, μέσω βαθμιαίας οικονομικής και συνταγματικής αλλαγής. Το 1910 τα μέλη της ίδρυσαν το Λαϊκό Κόμμα με τον Αλέξανδρο Παπαναστασίου."
+        }
+      }
+    },
+    {
+      "id": 99,
+      "sectionCode": "P-D4",
+      "sourcePages": "93–97",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_5.html",
+      "answer": "εθνικός διχασμός",
+      "status": "retained",
+      "reason": "Διάκριση των πολιτικών αιτίων από τις παρατεταμένες συνέπειες.",
+      "changes": {}
+    },
+    {
+      "id": 121,
+      "sectionCode": "P-D5",
+      "sourcePages": "97–98",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_5.html",
+      "answer": "Σοσιαλιστικό Εργατικό Κόμμα Ελλάδος",
+      "status": "revised",
+      "reason": "Εξειδίκευση κοινωνικών αιτίων και προγράμματος.",
+      "changes": {
+        "explanation": {
+          "before": "Η ίδρυση του ΣΕΚΕ συνδέθηκε με την ανάπτυξη της εργατικής οργάνωσης και τη διάδοση των σοσιαλιστικών ιδεών.",
+          "after": "Η ανεργία και οι δυσμενείς εργασιακές και βιοτικές συνθήκες ενίσχυσαν την πολιτικοποίηση των εργατών. Σοσιαλιστές ίδρυσαν το ΣΕΚΕ το 1918, με αιτήματα δημοκρατικών δικαιωμάτων, αναλογικής εκπροσώπησης και εθνικοποίησης μεγάλων πλουτοπαραγωγικών πηγών."
+        }
+      }
+    },
+    {
+      "id": 122,
+      "sectionCode": "P-E1",
+      "sourcePages": "99–103",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_6.html",
+      "answer": "Μικρασιατική καταστροφή",
+      "status": "revised",
+      "reason": "Σύνδεση με τη μεταβολή των πολιτικών προτεραιοτήτων.",
+      "changes": {
+        "explanation": {
+          "before": "Η καταστροφή του 1922 προκάλεσε κρίση της πολιτικής και εθνικής ιδεολογίας και επέβαλε νέες προτεραιότητες στο ελληνικό κράτος.",
+          "after": "Το 1922 τερματίστηκε η Μεγάλη Ιδέα ως στόχος εδαφικής επέκτασης. Οι περισσότεροι πρόσφυγες υποστήριξαν τους Φιλελευθέρους, ενώ οι κοινωνικές και οικονομικές συγκρούσεις απέκτησαν μεγαλύτερη βαρύτητα στην κομματική ζωή."
+        }
+      }
+    },
+    {
+      "id": 148,
+      "sectionCode": "P-E2",
+      "sourcePages": "104–110",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_6.html",
+      "answer": "δικτατορία Ιωάννη Μεταξά",
+      "status": "retained",
+      "reason": "Διατηρείται η ιστορική σύνδεση της δικτατορίας με την κρίση του κοινοβουλευτισμού.",
+      "changes": {}
+    },
+    {
+      "id": 143,
+      "sectionCode": "R-A1",
+      "sourcePages": "117–118",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_2.html",
+      "answer": "Κυδωνιείς",
+      "status": "revised",
+      "reason": "Η μαρτυρία των Κυδωνιέων στην Αίγινα τεκμηριώνει τη διατύπωση.",
+      "changes": {
+        "explanation": {
+          "before": "Οι πρόσφυγες από τις Κυδωνίες ζήτησαν περίθαλψη και τόπο εγκατάστασης, αντιμετωπίζοντας προβλήματα διαβίωσης και σχέσεων με τους ντόπιους.",
+          "after": "Οι Κυδωνιείς αντιμετώπισαν οξείες δυσκολίες επιβίωσης. Όσοι είχαν καταφύγει στην Αίγινα ζήτησαν με επιστολή τους προς το Βουλευτικό προστασία και βοήθεια για τις καθημερινές ανάγκες τους."
+        }
+      }
+    },
+    {
+      "id": 144,
+      "sectionCode": "R-A2",
+      "sourcePages": "118–120",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_2.html",
+      "answer": "Βόρειες Σποράδες",
+      "status": "retained",
+      "reason": "Διευκρινίζονται οι πληθυσμοί που αναζητούσαν καταφύγιο.",
+      "changes": {}
+    },
+    {
+      "id": 123,
+      "sectionCode": "R-A3",
+      "sourcePages": "120–122",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_2.html",
+      "answer": "Ερμούπολη",
+      "status": "retained",
+      "reason": "Η χρονολογία ονομασίας, η προέλευση των οικιστών και οι παράγοντες ανάπτυξης αντιστοιχούν στην ενότητα.",
+      "changes": {}
+    },
+    {
+      "id": 147,
+      "sectionCode": "R-A4",
+      "sourcePages": "122–123",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_2.html",
+      "answer": "Γ΄ Εθνική Συνέλευση",
+      "status": "revised",
+      "reason": "Ακριβέστερο περιεχόμενο των προσφυγικών αιτημάτων.",
+      "changes": {
+        "explanation": {
+          "before": "Στη Γ΄ Εθνική Συνέλευση οι προσφυγικές ομάδες επιδίωξαν μόνιμη εγκατάσταση. Οι συνθήκες του Αγώνα εμπόδισαν την ουσιαστική εφαρμογή των σχετικών αποφάσεων.",
+          "after": "Οι πρόσφυγες ζήτησαν εκπροσώπηση στη Συνέλευση και χώρο για μόνιμη εγκατάσταση. Το ψήφισμα της 5ης Μαΐου 1827 αναγνώρισε τη δυνατότητα υποβολής αιτημάτων για τη δημιουργία νέων πόλεων."
+        }
+      }
+    },
+    {
+      "id": 145,
+      "sectionCode": "R-C1",
+      "sourcePages": "129–131",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_4.html",
+      "answer": "Νέα Πέλλα",
+      "status": "retained",
+      "reason": "Ο συνοικισμός και η τοποθεσία τεκμηριώνονται ρητά.",
+      "changes": {}
+    },
+    {
+      "id": 124,
+      "sectionCode": "R-C2",
+      "sourcePages": "131–133",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_4.html",
+      "answer": "αυτόχθονες",
+      "status": "revised",
+      "reason": "Αποφεύγεται η απόδοση ενιαίας στάσης σε όλους τους αυτοχθόνες.",
+      "changes": {
+        "hint2": {
+          "before": "Ζητούσαν προτεραιότητα στην κατάληψη δημοσίων θέσεων.",
+          "after": "Στη διαμάχη του 1844 οι υποστηρικτές τους διεκδικούσαν προτεραιότητα στις δημόσιες θέσεις."
+        },
+        "explanation": {
+          "before": "Η παρουσία προσφύγων στη δημόσια διοίκηση προκάλεσε αντιδράσεις μεταξύ γηγενών, οι οποίες κορυφώθηκαν στην Εθνοσυνέλευση του 1843–1844.",
+          "after": "Η συνύπαρξη των γηγενών Ελλήνων με τους ομογενείς πρόσφυγες προκάλεσε ανταγωνισμό, που εκφράστηκε πολιτικά στις συζητήσεις της Εθνοσυνέλευσης του 1843–1844."
+        }
+      }
+    },
+    {
+      "id": 125,
+      "sectionCode": "R-C2",
+      "sourcePages": "131–133",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_4.html",
+      "answer": "ετερόχθονες",
+      "status": "revised",
+      "reason": "Προσθήκη του Β΄ ψηφίσματος και των κριτηρίων διορισμού.",
+      "changes": {
+        "explanation": {
+          "before": "Οι περιορισμοί διορισμού στο Δημόσιο αποτέλεσαν κεντρικό ζήτημα της διαμάχης μεταξύ του ντόπιου στοιχείου και των Ελλήνων που είχαν εγκατασταθεί από άλλες περιοχές.",
+          "after": "Το Β΄ ψήφισμα περιόρισε την πρόσβαση στις δημόσιες θέσεις με κριτήρια την προέλευση, τον χρόνο εγκατάστασης και την αποδεδειγμένη συμμετοχή στην Επανάσταση. Η ιδιαίτερη κοινοβουλευτική εκπροσώπηση προσφύγων συνδέθηκε με την ύπαρξη χωριστών συνοικισμών."
+        }
+      }
+    },
+    {
+      "id": 146,
+      "sectionCode": "R-D2",
+      "sourcePages": "135–136",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_5.html",
+      "answer": "Κρητική Επανάσταση του 1866–1869",
+      "status": "retained",
+      "reason": "Διατηρείται η βασική ιστορική συσχέτιση με το προσφυγικό κύμα.",
+      "changes": {}
+    },
+    {
+      "id": 127,
+      "sectionCode": "R-20A1",
+      "sourcePages": "138–140",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_7.html",
+      "answer": "πρώτος διωγμός",
+      "status": "revised",
+      "reason": "Σχολική ονομασία με σαφή διάκριση από την έξοδο του 1922.",
+      "changes": {
+        "hint1": {
+          "before": "Προσφυγικό ρεύμα κατά το 1914.",
+          "after": "Ονομασία του διωγμού των Ελλήνων της Οθωμανικής αυτοκρατορίας το 1914."
+        },
+        "hint2": {
+          "before": "Αφορούσε ελληνικούς πληθυσμούς της Οθωμανικής αυτοκρατορίας πριν από τη Μικρασιατική καταστροφή.",
+          "after": "Προηγήθηκε της Μικρασιατικής καταστροφής και προκάλεσε προσφυγικά ρεύματα."
+        }
+      }
+    },
+    {
+      "id": 31,
+      "sectionCode": "R-20B1",
+      "sourcePages": "144–146",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "Μικρασιατική καταστροφή",
+      "status": "retained",
+      "reason": "Η έξοδος του 1922 και οι επιπτώσεις διατυπώνονται ορθά.",
+      "changes": {}
+    },
+    {
+      "id": 32,
+      "sectionCode": "R-20B2",
+      "sourcePages": "146–149",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "προσωρινή στέγαση",
+      "status": "revised",
+      "reason": "Κατονομάζονται οι φορείς της προσωρινής στέγασης.",
+      "changes": {
+        "explanation": {
+          "before": "Η προσωρινή στέγαση αποτέλεσε επείγουσα ανάγκη, την οποία αντιμετώπισαν κρατικοί φορείς και φιλανθρωπικές οργανώσεις πριν από τη μονιμότερη εγκατάσταση.",
+          "after": "Το Υπουργείο Περιθάλψεως ανέλαβε την πρώτη στέγαση των προσφύγων. Το Ταμείο Περιθάλψεως Προσφύγων κατασκεύασε ξύλινα παραπήγματα. Για την κάλυψη των αναγκών χρησιμοποιήθηκαν επίσης δημόσια κτίρια και επιταγμένα ακίνητα."
+        }
+      }
+    },
+    {
+      "id": 126,
+      "sectionCode": "R-20B2",
+      "sourcePages": "146–149",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "Ταμείο Περιθάλψεως Προσφύγων",
+      "status": "revised",
+      "reason": "Ειδίκευση των κατασκευών σύμφωνα με το σχολικό εγχειρίδιο.",
+      "changes": {
+        "hint2": {
+          "before": "Ανήγειρε πρόχειρες κατασκευές για τη στέγαση των προσφύγων.",
+          "after": "Κατασκεύασε ξύλινα παραπήγματα για τη στέγαση των προσφύγων."
+        }
+      }
+    },
+    {
+      "id": 33,
+      "sectionCode": "R-20B3",
+      "sourcePages": "149–152",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "Συνθήκη ειρήνης της Λοζάνης",
+      "status": "retained",
+      "reason": "Διατηρείται η ορθή διάκριση Συνθήκης ειρήνης και Σύμβασης ανταλλαγής.",
+      "changes": {}
+    },
+    {
+      "id": 34,
+      "sectionCode": "R-20B3",
+      "sourcePages": "149–152",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "ανταλλαγή πληθυσμών",
+      "status": "revised",
+      "reason": "Συγκεκριμένη αναφορά στην αναδρομικότητα και τις εξαιρέσεις.",
+      "changes": {
+        "explanation": {
+          "before": "Η ανταλλαγή αφορούσε Έλληνες ορθοδόξους της Τουρκίας και μουσουλμάνους της Ελλάδας. Εξαιρέθηκαν συγκεκριμένες ομάδες στην Κωνσταντινούπολη, την Ίμβρο, την Τένεδο και τη Δυτική Θράκη.",
+          "after": "Η υποχρεωτική ανταλλαγή αφορούσε Έλληνες ορθοδόξους της Τουρκίας και μουσουλμάνους της Ελλάδας και είχε αναδρομική ισχύ για μετακινήσεις από τον Οκτώβριο του 1912. Το σχολικό βιβλίο αναφέρει ως εξαιρέσεις τους ορθοδόξους της Κωνσταντινούπολης, της Ίμβρου και της Τενέδου και τους μουσουλμάνους της Δυτικής Θράκης."
+        }
+      }
+    },
+    {
+      "id": 44,
+      "sectionCode": "R-20B3",
+      "sourcePages": "149–152",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "Μικτή Επιτροπή Ανταλλαγής",
+      "status": "revised",
+      "reason": "Εξειδίκευση της σύνθεσης του διεθνούς οργάνου.",
+      "changes": {
+        "explanation": {
+          "before": "Η Μικτή Επιτροπή καθόριζε τις διαδικασίες μετακίνησης και εκτίμησης των ακινήτων των ανταλλάξιμων. Συμμετείχαν Έλληνες, Τούρκοι και εκπρόσωποι ουδέτερων κρατών.",
+          "after": "Η Επιτροπή αποτελούνταν από τέσσερις Έλληνες, τέσσερις Τούρκους και τρεις εκπροσώπους ουδέτερων κρατών. Ρύθμιζε τη μετακίνηση των ανταλλάξιμων και την αποτίμηση της περιουσίας τους."
+        }
+      }
+    },
+    {
+      "id": 83,
+      "sectionCode": "R-20B3",
+      "sourcePages": "149–152",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "Σύμβαση της Λοζάνης",
+      "status": "retained",
+      "reason": "Διατηρείται η ορθή ημερομηνία και το περιεχόμενο.",
+      "changes": {}
+    },
+    {
+      "id": 102,
+      "sectionCode": "R-20B3",
+      "sourcePages": "149–152",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_8.html",
+      "answer": "ανταλλάξιμοι",
+      "status": "revised",
+      "reason": "Προσθήκη της δυνατότητας μεταφοράς κινητής περιουσίας.",
+      "changes": {
+        "explanation": {
+          "before": "Οι ανταλλάξιμοι αποκτούσαν την ιθαγένεια της χώρας εγκατάστασης και δικαιούνταν αποζημίωση για ακίνητη περιουσία που εγκατέλειψαν.",
+          "after": "Οι ανταλλάξιμοι έχαναν την παλιά ιθαγένεια και αποκτούσαν εκείνη της χώρας υποδοχής. Μπορούσαν να μεταφέρουν κινητά περιουσιακά στοιχεία και δικαιούνταν αποζημίωση από το κράτος υποδοχής για τα ακίνητα που εγκατέλειπαν."
+        }
+      }
+    },
+    {
+      "id": 35,
+      "sectionCode": "R-20C1",
+      "sourcePages": "153–156",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_9.html",
+      "answer": "Επιτροπή Αποκαταστάσεως Προσφύγων",
+      "status": "revised",
+      "reason": "Προτιμάται η ακριβής σχολική ορολογία για την αποστολή της ΕΑΠ.",
+      "changes": {
+        "explanation": {
+          "before": "Η ΕΑΠ είχε ως αποστολή την εξασφάλιση εργασίας που απέφερε εισόδημα και μόνιμης κατοικίας για τους πρόσφυγες. Η ελληνική κυβέρνηση της παραχώρησε εκτάσεις, οικόπεδα και δανειακούς πόρους.",
+          "after": "Αποστολή της ΕΑΠ ήταν η παραγωγική απασχόληση και η οριστική στέγαση των προσφύγων. Η ελληνική κυβέρνηση της παραχώρησε εκτάσεις, οικόπεδα και πόρους από δάνεια."
+        }
+      }
+    },
+    {
+      "id": 100,
+      "sectionCode": "R-20C1",
+      "sourcePages": "153–156",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_9.html",
+      "answer": "Κοινωνία των Εθνών",
+      "status": "retained",
+      "reason": "Η θεσμική πρωτοβουλία και ο χρόνος ίδρυσης παραμένουν ορθά.",
+      "changes": {}
+    },
+    {
+      "id": 37,
+      "sectionCode": "R-20C2",
+      "sourcePages": "156–157",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_9.html",
+      "answer": "αγροτική αποκατάσταση",
+      "status": "revised",
+      "reason": "Ακριβέστερη διατύπωση της αγροτικής αποκατάστασης.",
+      "changes": {
+        "explanation": {
+          "before": "Η αγροτική αποκατάσταση απέβλεπε στη δημιουργία μικρών γεωργικών εκμεταλλεύσεων. Οι πρόσφυγες εγκαθίσταντο σε υφιστάμενα ή νέα χωριά και συνοικισμούς.",
+          "after": "Στους αγρότες πρόσφυγες παραχωρήθηκαν κλήροι, κατοικίες, εργαλεία, ζώα και εφόδια καλλιέργειας. Η εγκατάσταση έγινε σε υπάρχοντες ή νεοσύστατους συνοικισμούς, με στόχο την αυτάρκεια των οικογενειών."
+        }
+      }
+    },
+    {
+      "id": 73,
+      "sectionCode": "R-20C2",
+      "sourcePages": "156–157",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_9.html",
+      "answer": "γεωργικός κλήρος",
+      "status": "revised",
+      "reason": "Ρητά κριτήρια μεγέθους κλήρου.",
+      "changes": {
+        "explanation": {
+          "before": "Η παραχώρηση του κλήρου μαζί με μέσα καλλιέργειας αποτέλεσε βασικό στοιχείο της αγροτικής αποκατάστασης.",
+          "after": "Το μέγεθος καθοριζόταν από τον αριθμό των μελών της οικογένειας, τη γονιμότητα του εδάφους, το είδος καλλιέργειας και τις δυνατότητες άρδευσης. Η διανομή οριστικοποιούνταν έπειτα από την κτηματογράφηση."
+        }
+      }
+    },
+    {
+      "id": 36,
+      "sectionCode": "R-20C3",
+      "sourcePages": "157–159",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_9.html",
+      "answer": "αστική αποκατάσταση",
+      "status": "revised",
+      "reason": "Διόρθωση ουσιαστικής διαφοράς αστικής και αγροτικής αποκατάστασης.",
+      "changes": {
+        "hint2": {
+          "before": "Αφορούσε κυρίως τη στέγαση, με νέους συνοικισμούς και κατοικίες.",
+          "after": "Περιλάμβανε στέγαση, όχι μέριμνα για εξεύρεση εργασίας."
+        },
+        "explanation": {
+          "before": "Τη στέγαση των αστών προσφύγων ανέλαβαν κυρίως το κράτος και η ΕΑΠ. Η αντιμετώπιση του προβλήματος ήταν δυσχερής λόγω της έκτασης των αναγκών και των περιορισμένων διαθέσιμων πόρων.",
+          "after": "Το κράτος ανέλαβε το μεγαλύτερο μέρος της αστικής αποκατάστασης και η ΕΑΠ μικρότερο. Η στεγαστική προσπάθεια δυσχεραινόταν από την ανεπάρκεια διαθέσιμων κατοικιών, τις οικονομικές δυσχέρειες και τις πολιτικές ανωμαλίες."
+        }
+      }
+    },
+    {
+      "id": 38,
+      "sectionCode": "R-20C3",
+      "sourcePages": "157–159",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_9.html",
+      "answer": "προσφυγικοί συνοικισμοί",
+      "status": "revised",
+      "reason": "Διατηρείται η ορθότητα, προστίθενται ενδεικτικά ονόματα.",
+      "changes": {
+        "explanation": {
+          "before": "Οι συνοικισμοί δημιουργήθηκαν για τη μόνιμη στέγαση των νεοφερμένων. Η οργάνωσή τους επηρέασε την οικιστική και δημογραφική φυσιογνωμία των πόλεων.",
+          "after": "Για τη στέγαση των αστών προσφύγων δημιουργήθηκαν συνοικισμοί όπως η Καισαριανή, ο Βύρωνας, η Νέα Ιωνία και η Κοκκινιά. Η ανάπτυξή τους μετέβαλε την οικιστική φυσιογνωμία των πόλεων."
+        }
+      }
+    },
+    {
+      "id": 91,
+      "sectionCode": "R-20D1",
+      "sourcePages": "160–161",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_10.html",
+      "answer": "αποζημίωση των ανταλλάξιμων",
+      "status": "retained",
+      "reason": "Σωστή διάκριση οριστικής και προσωρινής εκτίμησης.",
+      "changes": {}
+    },
+    {
+      "id": 101,
+      "sectionCode": "R-20D1",
+      "sourcePages": "160–161",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_10.html",
+      "answer": "Γενική Διεύθυνση Ανταλλαγής Πληθυσμών",
+      "status": "retained",
+      "reason": "Επαληθεύεται η υπηρεσιακή υπαγωγή και ο σκοπός.",
+      "changes": {}
+    },
+    {
+      "id": 41,
+      "sectionCode": "R-20D2",
+      "sourcePages": "161–162",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_10.html",
+      "answer": "Συμφωνία της Άγκυρας",
+      "status": "revised",
+      "reason": "Ακριβέστερη αποτύπωση του συμψηφισμού.",
+      "changes": {
+        "hint2": {
+          "before": "Προέβλεπε την απόσβεση αμοιβαίων οικονομικών υποχρεώσεων.",
+          "after": "Συμψήφισε τις ελληνικές και μουσουλμανικές ανταλλάξιμες περιουσίες."
+        },
+        "explanation": {
+          "before": "Η συμφωνία της 10ης Ιουνίου 1930 ρύθμισε οικονομικές εκκρεμότητες μεταξύ των δύο κρατών, προκαλώντας αντιδράσεις μεταξύ προσφύγων.",
+          "after": "Η οικονομική συμφωνία της 10ης Ιουνίου 1930 ρύθμισε, μεταξύ άλλων, τις ανταλλάξιμες περιουσίες και την εκκαθάριση αμοιβαίων οικονομικών εκκρεμοτήτων. Ο συμψηφισμός των περιουσιών προκάλεσε έντονες αντιδράσεις προσφύγων."
+        }
+      }
+    },
+    {
+      "id": 128,
+      "sectionCode": "R-20D2",
+      "sourcePages": "161–162",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_10.html",
+      "answer": "Σύμφωνο φιλίας, ουδετερότητας και διαιτησίας",
+      "status": "revised",
+      "reason": "Ο τίτλος και η χρονολογία παραμένουν· διορθώνεται η στίξη.",
+      "changes": {
+        "answer": {
+          "before": "Σύμφωνο φιλίας ουδετερότητας και διαιτησίας",
+          "after": "Σύμφωνο φιλίας, ουδετερότητας και διαιτησίας"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "sectionCode": "R-20E1",
+      "sourcePages": "163–165",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_11.html",
+      "answer": "διάκριση προσφύγων και γηγενών",
+      "status": "retained",
+      "reason": "Οι αντιθέσεις προσφύγων και γηγενών ορθά περιγράφονται.",
+      "changes": {}
+    },
+    {
+      "id": 74,
+      "sectionCode": "R-20E1",
+      "sourcePages": "163–165",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_11.html",
+      "answer": "ενσωμάτωση των προσφύγων",
+      "status": "revised",
+      "reason": "Διαφοροποίηση ενσωμάτωσης κατά κοινωνική προέλευση.",
+      "changes": {
+        "explanation": {
+          "before": "Παρά τις αντιθέσεις με τους γηγενείς και τις δύσκολες οικονομικές συνθήκες, οι πρόσφυγες εντάχθηκαν σταδιακά στην ελληνική κοινωνία.",
+          "after": "Οι εύποροι πρόσφυγες εντάχθηκαν ταχύτερα, ενώ για πολλούς άλλους η κοινωνική ενσωμάτωση υπήρξε βραδεία, παρά τη στεγαστική και επαγγελματική αποκατάστασή τους. Οι δυσχέρειες διαβίωσης και οι αντιθέσεις με γηγενείς επιβράδυναν τη διαδικασία."
+        }
+      }
+    },
+    {
+      "id": 39,
+      "sectionCode": "R-20E2",
+      "sourcePages": "166–170",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_11.html",
+      "answer": "δημογραφικές επιπτώσεις",
+      "status": "retained",
+      "reason": "Επαληθεύεται η δημογραφική και εθνολογική διάσταση.",
+      "changes": {}
+    },
+    {
+      "id": 40,
+      "sectionCode": "R-20E2",
+      "sourcePages": "166–170",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_11.html",
+      "answer": "εργατικό δυναμικό",
+      "status": "revised",
+      "reason": "Εξειδίκευση των κλάδων και του παραγωγικού ρόλου.",
+      "changes": {
+        "explanation": {
+          "before": "Η προσφυγική εγκατάσταση ενίσχυσε την προσφορά εργασίας, τη ζήτηση προϊόντων και την επιχειρηματική δραστηριότητα, ευνοώντας τη βιομηχανία.",
+          "after": "Η προσφυγική εγκατάσταση αύξησε το διαθέσιμο εργατικό δυναμικό και την αγορά προϊόντων. Πρόσφυγες με επαγγελματική κατάρτιση και κεφάλαια συνέβαλαν στην ανάπτυξη της κλωστοϋφαντουργίας, της ταπητουργίας και άλλων βιομηχανικών κλάδων."
+        }
+      }
+    },
+    {
+      "id": 43,
+      "sectionCode": "R-20E2",
+      "sourcePages": "166–170",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_11.html",
+      "answer": "πολιτισμός",
+      "status": "retained",
+      "reason": "Διατηρείται η έμφαση στη μουσική, λογοτεχνία και πολιτιστική παράδοση.",
+      "changes": {}
+    },
+    {
+      "id": 84,
+      "sectionCode": "R-20E2",
+      "sourcePages": "166–170",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_11.html",
+      "answer": "ταπητουργία",
+      "status": "retained",
+      "reason": "Τεκμηριώνεται η συμβολή της ταπητουργίας και της εργασίας των προσφύγων.",
+      "changes": {}
+    },
+    {
+      "id": 46,
+      "sectionCode": "K-C3",
+      "sourcePages": "189–191",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_4.html",
+      "answer": "ολοκαύτωμα του Αρκαδίου",
+      "status": "retained",
+      "reason": "Διατηρείται η ιστορική και διεθνής σημασία χωρίς περιττές δραματοποιήσεις.",
+      "changes": {}
+    },
+    {
+      "id": 133,
+      "sectionCode": "K-D2",
+      "sourcePages": "194–196",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_5.html",
+      "answer": "Σύμβαση της Χαλέπας",
+      "status": "revised",
+      "reason": "Συγκεκριμένες διοικητικές διατάξεις αντί γενικής αναφοράς.",
+      "changes": {
+        "hint1": {
+          "before": "Διεθνώς σημαντική ρύθμιση του κρητικού καθεστώτος το 1878.",
+          "after": "Νέος Οργανικός Νόμος που συμφωνήθηκε το 1878."
+        },
+        "explanation": {
+          "before": "Η Σύμβαση της Χαλέπας διεύρυνε τα πολιτικά και διοικητικά δικαιώματα των Κρητών και αποτέλεσε βήμα προς τη μελλοντική αυτονομία.",
+          "after": "Η συμφωνία προέβλεπε δυνατότητα διορισμού χριστιανού Γενικού Διοικητή, πλειοψηφία χριστιανών στη Γενική Συνέλευση και ιδιαίτερα διοικητικά και οικονομικά προνόμια. Η Κρήτη αποκτούσε καθεστώς ημιαυτόνομης επαρχίας."
+        }
+      }
+    },
+    {
+      "id": 86,
+      "sectionCode": "K-D7",
+      "sourcePages": "201–202",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_5.html",
+      "answer": "λύση της αυτονομίας",
+      "status": "retained",
+      "reason": "Σαφής διάκριση αυτονομίας από ένωση.",
+      "changes": {}
+    },
+    {
+      "id": 48,
+      "sectionCode": "K-E1",
+      "sourcePages": "206–207",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Κρητική Πολιτεία",
+      "status": "revised",
+      "reason": "Εξειδίκευση της οργάνωσης του πολιτειακού σχήματος.",
+      "changes": {
+        "explanation": {
+          "before": "Η Κρητική Πολιτεία οργανώθηκε από το 1898 με σύνταγμα, κυβέρνηση και θεσμούς διοίκησης υπό διεθνή προστασία.",
+          "after": "Με την εγκατάσταση του Γεωργίου το 1898 συστάθηκε επιτροπή για τη σύνταξη του κρητικού συντάγματος, διεξήχθησαν εκλογές και συγκροτήθηκε η Κρητική Βουλή. Το νέο πολιτειακό σχήμα λειτουργούσε υπό διεθνή προστασία."
+        }
+      }
+    },
+    {
+      "id": 49,
+      "sectionCode": "K-E1",
+      "sourcePages": "206–207",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Ύπατος Αρμοστής",
+      "status": "revised",
+      "reason": "Σχολική αναφορά στον Ηγεμόνα και στις εξουσίες του.",
+      "changes": {
+        "hint1": {
+          "before": "Ανώτατος άρχοντας της αυτόνομης Κρήτης.",
+          "after": "Ανώτατος άρχοντας της αυτόνομης Κρήτης, που ονομάστηκε και Ηγεμόνας."
+        }
+      }
+    },
+    {
+      "id": 50,
+      "sectionCode": "K-E1",
+      "sourcePages": "206–207",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "πρίγκιπας Γεώργιος",
+      "status": "revised",
+      "reason": "Σαφής διάκριση έναρξης Αρμοστείας και συνταγματικής οργάνωσης.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Γεώργιος ανέλαβε την Αρμοστεία στο τέλος του 1898 και διέθετε σημαντικές εξουσίες βάσει του κρητικού συντάγματος.",
+          "after": "Ο Γεώργιος εγκαταστάθηκε στην Κρήτη το 1898 ως πρώτος Ύπατος Αρμοστής. Ακολούθησαν η κατάρτιση του συντάγματος, η ανάδειξη πληρεξουσίων και η συγκρότηση της κυβέρνησης."
+        }
+      }
+    },
+    {
+      "id": 56,
+      "sectionCode": "K-E1",
+      "sourcePages": "206–207",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "διεθνής προστασία",
+      "status": "revised",
+      "reason": "Η διατήρηση οθωμανικής επικυριαρχίας διευκρινίζει το μεταβατικό καθεστώς.",
+      "changes": {
+        "explanation": {
+          "before": "Η αυτονομία της Κρήτης στηρίχθηκε στη συμφωνία των Μεγάλων Δυνάμεων και στην εγκατάσταση του Ύπατου Αρμοστή.",
+          "after": "Η αυτόνομη Κρήτη οργανώθηκε με τη συμφωνία των Μεγάλων Δυνάμεων και υπό την προστασία τους, ενώ διατηρήθηκε τυπικά η οθωμανική επικυριαρχία."
+        }
+      }
+    },
+    {
+      "id": 75,
+      "sectionCode": "K-E1",
+      "sourcePages": "206–207",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Κρητική Βουλή",
+      "status": "revised",
+      "reason": "Προσθήκη χρονολογίας έναρξης εργασιών και σύνθεσης.",
+      "changes": {
+        "explanation": {
+          "before": "Η οργάνωση του νέου καθεστώτος περιλάμβανε αντιπροσωπευτικό σώμα και κυβέρνηση, καθώς και τη διαμόρφωση συνταγματικού πλαισίου.",
+          "after": "Οι εκλογές ανέδειξαν 138 χριστιανούς και 50 μουσουλμάνους πληρεξουσίους. Η Κρητική Βουλή άρχισε τις εργασίες της τον Φεβρουάριο του 1899."
+        }
+      }
+    },
+    {
+      "id": 130,
+      "sectionCode": "K-E2",
+      "sourcePages": "208",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Οργανικός Νόμος του 1900",
+      "status": "revised",
+      "reason": "Ακριβέστερο περιεχόμενο του εκκλησιαστικού καθεστώτος.",
+      "changes": {
+        "explanation": {
+          "before": "Η εκκλησιαστική ρύθμιση διαμόρφωσε το ημιαυτόνομο καθεστώς της Εκκλησίας της Κρήτης και καθόρισε τον τρόπο ανάδειξης της ηγεσίας της.",
+          "after": "Ο νόμος ρύθμισε τις σχέσεις της Εκκλησίας της Κρήτης με το Οικουμενικό Πατριαρχείο και την εκλογή του Μητροπολίτη και των επισκόπων. Καθιέρωσε ημιαυτόνομο καθεστώς, με εκλογή του Προκαθημένου από το Πατριαρχείο."
+        }
+      }
+    },
+    {
+      "id": 149,
+      "sectionCode": "K-E2",
+      "sourcePages": "208",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Σπιναλόγκα",
+      "status": "retained",
+      "reason": "Ο χρόνος οργάνωσης του λεπροκομείου και το πλαίσιο δημόσιας υγείας επαληθεύονται.",
+      "changes": {}
+    },
+    {
+      "id": 51,
+      "sectionCode": "K-E3",
+      "sourcePages": "208–209",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Ελευθέριος Βενιζέλος",
+      "status": "revised",
+      "reason": "Αποφεύγεται η απόδοση άμεσης λύσης ως δεδομένης θέσης του Γεωργίου.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Βενιζέλος υποστήριξε ότι η ένωση έπρεπε να προωθηθεί με βαθμιαίες επιτυχίες, ενώ ο Γεώργιος επιδίωκε την άμεση διπλωματική επίλυσή της.",
+          "after": "Ο Γεώργιος προσέβλεπε στη διπλωματική διευθέτηση μέσω αιτημάτων προς τις Μεγάλες Δυνάμεις. Ο Βενιζέλος υποστήριζε σταδιακή πρόοδο, αρχίζοντας από την απομάκρυνση των ξένων στρατευμάτων και την οργάνωση της τοπικής πολιτοφυλακής."
+        }
+      }
+    },
+    {
+      "id": 47,
+      "sectionCode": "K-E4",
+      "sourcePages": "209–216",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Μεγάλες Δυνάμεις",
+      "status": "retained",
+      "reason": "Ορθός ο ρόλος των Δυνάμεων στις διαπραγματεύσεις.",
+      "changes": {}
+    },
+    {
+      "id": 52,
+      "sectionCode": "K-E4",
+      "sourcePages": "209–216",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "επανάσταση του Θερίσου",
+      "status": "revised",
+      "reason": "Συγκεκριμενοποίηση αποτελέσματος των μεταρρυθμίσεων.",
+      "changes": {
+        "explanation": {
+          "before": "Η επανάσταση πρόβαλε την ένωση με την Ελλάδα και τη μεταβολή του ανελεύθερου πολιτειακού καθεστώτος. Οδήγησε σε νέες διπλωματικές ρυθμίσεις, χωρίς άμεση επίτευξη της ένωσης.",
+          "after": "Η αντιπαράθεση για το συνταγματικό καθεστώς και τη διαχείριση της ένωσης οδήγησε στο κίνημα του Θερίσου. Ακολούθησε νέα ρύθμιση που προέβλεπε αναδιοργάνωση της Χωροφυλακής, δημιουργία Πολιτοφυλακής και αποχώρηση των ξένων στρατευμάτων."
+        }
+      }
+    },
+    {
+      "id": 85,
+      "sectionCode": "K-E4",
+      "sourcePages": "209–216",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "προκήρυξη της αντιπολίτευσης",
+      "status": "revised",
+      "reason": "Διάκριση των τριών ιεραρχημένων αιτημάτων.",
+      "changes": {
+        "explanation": {
+          "before": "Η προκήρυξη της αντιπολίτευσης αποτέλεσε προαναγγελία του κινήματος του Θερίσου και εξέφρασε την αμφισβήτηση της πολιτικής του Αρμοστή.",
+          "after": "Η προκήρυξη του Φεβρουαρίου 1905 έθετε κατά προτεραιότητα την ένωση. Αν αυτή δεν επιτυγχανόταν, επιδίωκε πολιτική προσέγγιση προς την Ελλάδα και, ως τρίτη δυνατότητα, συνταγματική αναθεώρηση."
+        }
+      }
+    },
+    {
+      "id": 103,
+      "sectionCode": "K-E4",
+      "sourcePages": "209–216",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Διεθνής Επιτροπή",
+      "status": "retained",
+      "reason": "Η χρονική αναφορά και οι αρμοδιότητες της επιτροπής είναι ορθές.",
+      "changes": {}
+    },
+    {
+      "id": 131,
+      "sectionCode": "K-E4",
+      "sourcePages": "209–216",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Κωνσταντίνος Φούμης",
+      "status": "retained",
+      "reason": "Ορθή η σύνθεση της ηγετικής τριανδρίας.",
+      "changes": {}
+    },
+    {
+      "id": 105,
+      "sectionCode": "K-E5",
+      "sourcePages": "216–217",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Αλέξανδρος Ζαΐμης",
+      "status": "revised",
+      "reason": "Εμπλουτισμός με παιδεία και δημόσια υγεία.",
+      "changes": {
+        "explanation": {
+          "before": "Κατά την αρμοστεία του Ζαΐμη αναδιοργανώθηκε η διοίκηση και η Πολιτοφυλακή, γεγονός που ευνόησε την απόφαση αποχώρησης των ξένων στρατευμάτων.",
+          "after": "Στην αρμοστεία του Ζαΐμη αποκαταστάθηκε η πολιτική ομαλότητα, βελτιώθηκε η οικονομία, αναδιοργανώθηκε η διοίκηση και ενισχύθηκαν η παιδεία και η δημόσια υγεία. Συγκροτήθηκε επίσης η Κρητική Πολιτοφυλακή."
+        }
+      }
+    },
+    {
+      "id": 129,
+      "sectionCode": "K-E5",
+      "sourcePages": "216–217",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Πολιτοφυλακή της Κρήτης",
+      "status": "retained",
+      "reason": "Η συγκρότηση του πρώτου στρατού του νησιού και η σημασία της επαληθεύονται.",
+      "changes": {}
+    },
+    {
+      "id": 54,
+      "sectionCode": "K-E6",
+      "sourcePages": "217–218",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "πρώτο ενωτικό ψήφισμα των Κρητών",
+      "status": "revised",
+      "reason": "Διάκριση πρώτου λαϊκού ψηφίσματος και επίσημου κυβερνητικού ψηφίσματος.",
+      "changes": {
+        "hint1": {
+          "before": "Πράξη της κρητικής κυβέρνησης τον Σεπτέμβριο του 1908.",
+          "after": "Λαϊκή απόφαση του Σεπτεμβρίου 1908, την οποία ακολούθησε επίσημο κυβερνητικό ψήφισμα."
+        },
+        "explanation": {
+          "before": "Το ψήφισμα του 1908 και η συγκρότηση προσωρινής κυβέρνησης αποτέλεσαν βήμα προς την ένωση, χωρίς να επιφέρουν την άμεση διεθνή κατοχύρωσή της.",
+          "after": "Η λαϊκή συγκέντρωση στα Χανιά ενέκρινε το ψήφισμα της ένωσης και ακολούθησε στις 24 Σεπτεμβρίου 1908 το κυβερνητικό ψήφισμα. Η ελληνική κυβέρνηση δεν αναγνώρισε επίσημα την ένωση, ενώ οι Δυνάμεις δεν άλλαξαν το διεθνές καθεστώς."
+        }
+      }
+    },
+    {
+      "id": 92,
+      "sectionCode": "K-E6",
+      "sourcePages": "217–218",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Προσωρινή Κυβέρνηση της Κρήτης",
+      "status": "retained",
+      "reason": "Ορθός ο διακομματικός χαρακτήρας και το πολιτικό πλαίσιο.",
+      "changes": {}
+    },
+    {
+      "id": 76,
+      "sectionCode": "K-E7",
+      "sourcePages": "218–219",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "ελληνική σημαία",
+      "status": "revised",
+      "reason": "Προσθήκη σαφούς αποτελέσματος της διπλωματικής κρίσης.",
+      "changes": {
+        "explanation": {
+          "before": "Η συμβολική προβολή της ένωσης δεν συνοδεύτηκε αμέσως από τη διεθνή αναγνώρισή της. Οι Δυνάμεις παρενέβησαν στο ζήτημα της σημαίας.",
+          "after": "Οι Δυνάμεις απαίτησαν την υποστολή της ελληνικής σημαίας από τον Φιρκά. Η κρητική κυβέρνηση αρνήθηκε και παραιτήθηκε. Η ένωση δεν είχε ακόμη διεθνώς κατοχυρωθεί."
+        }
+      }
+    },
+    {
+      "id": 104,
+      "sectionCode": "K-E8",
+      "sourcePages": "219",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "μετάκληση του Βενιζέλου στην Αθήνα",
+      "status": "revised",
+      "reason": "Διευκρίνιση της πολιτικής επιφυλακτικότητας του Βενιζέλου.",
+      "changes": {
+        "explanation": {
+          "before": "Η ανάδειξη του Βενιζέλου στην ελληνική πολιτική ζωή επηρέασε τις επιλογές για το Κρητικό Ζήτημα και τη διπλωματική διαχείρισή του.",
+          "after": "Ως πρωθυπουργός της Ελλάδας ο Βενιζέλος απέφευγε να επισπεύσει τη λύση του Κρητικού Ζητήματος πριν το επιτρέψουν οι διεθνείς συνθήκες. Η άρνησή του να δεχτεί Κρήτες βουλευτές στο ελληνικό κοινοβούλιο προκάλεσε αντιδράσεις στην Κρήτη."
+        }
+      }
+    },
+    {
+      "id": 45,
+      "sectionCode": "K-E9",
+      "sourcePages": "219–220",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Κρητικό Ζήτημα",
+      "status": "retained",
+      "reason": "Σαφής η σταδιακή διευθέτηση και η χρονολογία του 1913.",
+      "changes": {}
+    },
+    {
+      "id": 53,
+      "sectionCode": "K-E9",
+      "sourcePages": "219–220",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "ένωση της Κρήτης με την Ελλάδα",
+      "status": "revised",
+      "reason": "Προσθήκη της επίσημης ημερομηνίας και της ειρηνευτικής ρύθμισης.",
+      "changes": {
+        "explanation": {
+          "before": "Οι διπλωματικές εξελίξεις μετά τους Βαλκανικούς πολέμους επέτρεψαν την επίσημη ενσωμάτωση της Κρήτης στο ελληνικό κράτος.",
+          "after": "Η Συνθήκη του Λονδίνου και η ελληνοτουρκική συνθήκη ειρήνης του 1913 εξασφάλισαν την οριστική διευθέτηση του καθεστώτος. Η ένωση κηρύχθηκε επίσημα την 1η Δεκεμβρίου 1913."
+        }
+      }
+    },
+    {
+      "id": 55,
+      "sectionCode": "K-E9",
+      "sourcePages": "219–220",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Βαλκανικοί πόλεμοι",
+      "status": "retained",
+      "reason": "Η έκβαση των πολέμων συνδέεται ορθά με την οριστική επίλυση.",
+      "changes": {}
+    },
+    {
+      "id": 132,
+      "sectionCode": "K-E9",
+      "sourcePages": "219–220",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index4_6.html",
+      "answer": "Συνθήκη του Λονδίνου",
+      "status": "revised",
+      "reason": "Προσδιορίζεται το άρθρο και διακρίνεται η συμπληρωματική συνθήκη ειρήνης.",
+      "changes": {
+        "explanation": {
+          "before": "Η συνθήκη του 1913 αποτέλεσε καθοριστικό διπλωματικό βήμα για την οριστική ενσωμάτωση της Κρήτης στο ελληνικό κράτος.",
+          "after": "Με το άρθρο 4 της Συνθήκης του Λονδίνου της 30ής Μαΐου 1913 ο σουλτάνος παραιτήθηκε από τα δικαιώματά του στην Κρήτη υπέρ των Μεγάλων Δυνάμεων. Η ελληνοτουρκική ειρήνη του Νοεμβρίου συμπλήρωσε τη διευθέτηση."
+        }
+      }
+    },
+    {
+      "id": 57,
+      "sectionCode": "T-A1",
+      "sourcePages": "223",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_1.html",
+      "answer": "Παρευξείνιος Ελληνισμός",
+      "status": "retained",
+      "reason": "Ο γεωγραφικός προσδιορισμός του όρου είναι ορθός.",
+      "changes": {}
+    },
+    {
+      "id": 58,
+      "sectionCode": "T-A1",
+      "sourcePages": "223",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_1.html",
+      "answer": "Εύξεινος Πόντος",
+      "status": "retained",
+      "reason": "Σαφής αντιστοίχιση του ιστορικού και του νεότερου γεωγραφικού ονόματος.",
+      "changes": {}
+    },
+    {
+      "id": 87,
+      "sectionCode": "T-B2",
+      "sourcePages": "232–234",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_2.html",
+      "answer": "κράτος των Μεγάλων Κομνηνών",
+      "status": "revised",
+      "reason": "Προσθήκη ιδρυτή και πολιτικής συνθήκης.",
+      "changes": {
+        "explanation": {
+          "before": "Το κράτος της Τραπεζούντας αποτέλεσε πολιτικό και πολιτισμικό κέντρο του ελληνισμού του Πόντου κατά την ύστερη βυζαντινή περίοδο.",
+          "after": "Το κράτος ιδρύθηκε το 1204 από τον Αλέξιο, απόγονο της δυναστείας των Κομνηνών, μέσα στις συνθήκες διαμελισμού του βυζαντινού κράτους. Η Τραπεζούντα παρέμεινε σημαντικό πολιτιστικό και εμπορικό κέντρο έως την οθωμανική κατάκτησή της το 1461."
+        }
+      }
+    },
+    {
+      "id": 60,
+      "sectionCode": "T-C1",
+      "sourcePages": "235–237",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_3.html",
+      "answer": "ελληνικές παροικίες",
+      "status": "retained",
+      "reason": "Διευκρίνιση ότι πρόκειται για κοινότητες εκτός του ιστορικού Πόντου.",
+      "changes": {}
+    },
+    {
+      "id": 64,
+      "sectionCode": "T-C1",
+      "sourcePages": "235–237",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_3.html",
+      "answer": "μεταναστευτικά ρεύματα",
+      "status": "retained",
+      "reason": "Ορθές οι κύριες κατευθύνσεις των μετακινήσεων.",
+      "changes": {}
+    },
+    {
+      "id": 65,
+      "sectionCode": "T-C1",
+      "sourcePages": "235–237",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_3.html",
+      "answer": "Νιέζιν",
+      "status": "revised",
+      "reason": "Το σχολικό βιβλίο χρησιμοποιεί Νιέζιν· διατηρείται και η παλιότερη αποδεκτή γραφή.",
+      "changes": {
+        "answer": {
+          "before": "Νίζιν",
+          "after": "Νιέζιν"
+        },
+        "aliases": {
+          "before": [],
+          "after": [
+            "Νίζιν"
+          ]
+        },
+        "explanation": {
+          "before": "Η κοινότητα του Νίζιν ανέπτυξε ελληνικούς θεσμούς διοίκησης, δικαιοσύνης και παιδείας, στο πλαίσιο των προνομίων που είχε αποκτήσει.",
+          "after": "Η ελληνική κοινότητα του Νιέζιν απέκτησε δικαστήρια, αυτοδιοίκηση, σχολεία και εκκλησίες, καθώς και φορολογικές διευκολύνσεις και δικαίωμα ελεύθερου εμπορίου."
+        }
+      }
+    },
+    {
+      "id": 88,
+      "sectionCode": "T-C4",
+      "sourcePages": "242–244",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_3.html",
+      "answer": "κρυπτοχριστιανοί",
+      "status": "retained",
+      "reason": "Διατηρείται ο δόκιμος ιστορικός όρος και η σαφής θρησκευτική διάκριση.",
+      "changes": {}
+    },
+    {
+      "id": 59,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "λεπτοκαρυά",
+      "status": "revised",
+      "reason": "Το Χρηστικό Λεξικό ορίζει τη λεπτοκαρυά ως φουντουκιά· στο βιβλίο χρησιμοποιείται με αναφορά στον εξαγόμενο καρπό. Η παλιά εναλλακτική «φουντούκι» αφαιρείται, επειδή κατονομάζει τον καρπό αντί του δέντρου.",
+      "changes": {
+        "hint1": {
+          "before": "Αγροτικό προϊόν του Πόντου με σημαντική εξαγωγική δραστηριότητα.",
+          "after": "Δέντρο γνωστό και ως φουντουκιά, του οποίου οι καρποί αποτελούσαν εξαγώγιμο προϊόν του Πόντου."
+        },
+        "hint2": {
+          "before": "Συνδέθηκε με αγορές όπως το Αμβούργο και η Ρωσία.",
+          "after": "Το σχολικό βιβλίο χρησιμοποιεί τη λόγια ονομασία του σε αναφορά στο εμπόριο του Αμβούργου και της Ρωσίας."
+        },
+        "explanation": {
+          "before": "Η εξαγωγή λεπτοκαρυάς υπήρξε σημαντική δραστηριότητα της οικονομίας του Πόντου μαζί με άλλα γεωργικά και δασικά προϊόντα.",
+          "after": "Η λεπτοκαρυά είναι η φουντουκιά. Η παραγωγή και εξαγωγή των καρπών της προς το Αμβούργο, την Τεργέστη, τη Νέα Υόρκη και τη Ρωσία είχε ιδιαίτερη οικονομική σημασία."
+        },
+        "aliases": {
+          "before": [
+            "φουντούκι"
+          ],
+          "after": [
+            "φουντουκιά"
+          ]
+        }
+      }
+    },
+    {
+      "id": 61,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Τραπεζούντα",
+      "status": "revised",
+      "reason": "Προσθήκη της διαμετακομιστικής λειτουργίας και της αλλαγής μετά το 1869.",
+      "changes": {
+        "explanation": {
+          "before": "Η Τραπεζούντα συγκέντρωνε εμπορικούς και τραπεζικούς οίκους, εκπαιδευτικά ιδρύματα και έντονη πνευματική δραστηριότητα.",
+          "after": "Η Τραπεζούντα ήταν σημαντικός κόμβος του διαμετακομιστικού εμπορίου μεταξύ Ανατολής και Δύσης. Μετά τη διάνοιξη της Διώρυγας του Σουέζ το λιμάνι της άρχισε να παρακμάζει, αλλά οι ελληνικοί εμπορικοί και τραπεζικοί οίκοι διατήρησαν σημαντική θέση."
+        }
+      }
+    },
+    {
+      "id": 62,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Φροντιστήριο της Τραπεζούντας",
+      "status": "retained",
+      "reason": "Ο χρόνος ίδρυσης και λειτουργίας επαληθεύεται.",
+      "changes": {}
+    },
+    {
+      "id": 63,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Σεβαστός Κυμινήτης",
+      "status": "retained",
+      "reason": "Το σχολικό βιβλίο ονομάζει τον ιδρυτή και επιβεβαιώνει το 1682.",
+      "changes": {}
+    },
+    {
+      "id": 66,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "ναυτιλία",
+      "status": "revised",
+      "reason": "Ο ακριβέστερος όρος της ενότητας είναι διαμετακομιστικό εμπόριο· διατηρείται το λήμμα ναυτιλία, με διάκριση ναυπηγικής και μεταφορών.",
+      "changes": {
+        "hint1": {
+          "before": "Κλάδος που εξυπηρετούσε τις εμπορικές επαφές των λιμανιών του Πόντου.",
+          "after": "Κλάδος θαλάσσιων μεταφορών που εξυπηρετούσε τα εμπορικά λιμάνια του Πόντου."
+        },
+        "explanation": {
+          "before": "Οι θαλάσσιες συγκοινωνίες και εμπορικές σχέσεις ευνόησαν την οικονομική ανάπτυξη των παραλιακών πόλεων του Πόντου.",
+          "after": "Οι θαλάσσιες μεταφορές στήριξαν το διαμετακομιστικό εμπόριο και τη διασύνδεση των λιμανιών του Ευξείνου Πόντου. Το σχολικό βιβλίο τονίζει επίσης τη σημαντική ανάπτυξη της ναυπηγικής."
+        }
+      }
+    },
+    {
+      "id": 67,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "ελληνικό τυπογραφείο",
+      "status": "retained",
+      "reason": "Επιβεβαιώνονται η χρονολογία και η συμβολή του τυπογραφείου.",
+      "changes": {}
+    },
+    {
+      "id": 68,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "εθνική συνείδηση",
+      "status": "retained",
+      "reason": "Ορθός ο συσχετισμός παιδείας, Τύπου και εθνικής συνείδησης.",
+      "changes": {}
+    },
+    {
+      "id": 77,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "εμπορικοί οίκοι",
+      "status": "revised",
+      "reason": "Εξειδίκευση της οικονομικής παρουσίας των οίκων.",
+      "changes": {
+        "explanation": {
+          "before": "Οι ελληνικοί εμπορικοί και τραπεζικοί οίκοι είχαν εξέχουσα θέση στην οικονομική ζωή του ανατολικού Πόντου στα τέλη του 19ου αιώνα.",
+          "after": "Στην Τραπεζούντα τέσσερις μεγάλοι ελληνικοί εμπορικοί και τραπεζικοί οίκοι μαζί με το υποκατάστημα της Τράπεζας Αθηνών έλεγχαν σημαντικό μέρος της οικονομίας του ανατολικού Πόντου."
+        }
+      }
+    },
+    {
+      "id": 78,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "ευεργέτες",
+      "status": "retained",
+      "reason": "Η ευεργετική δράση των επιχειρηματιών συνδέεται ρητά με την παιδεία και την κοινωνική μέριμνα.",
+      "changes": {}
+    },
+    {
+      "id": 138,
+      "sectionCode": "T-D1",
+      "sourcePages": "245–249",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Κερασούντα",
+      "status": "revised",
+      "reason": "Σαφέστερη σύνδεση του λήμματος με τη βιομηχανία ξυλείας και το εμπόριο.",
+      "changes": {
+        "hint2": {
+          "before": "Στην περιοχή της αναπτύχθηκε η εκμετάλλευση δασών και η επεξεργασία ξυλείας.",
+          "after": "Στην περιοχή της λειτουργούσαν εργοστάσια ατμοπριόνων για την επεξεργασία ξυλείας."
+        },
+        "explanation": {
+          "before": "Η Κερασούντα συνδεόταν με την αξιοποίηση των τοπικών φυσικών πόρων και την εξαγωγική οικονομία του Πόντου.",
+          "after": "Στην Κερασούντα η εκμετάλλευση των δασών και η παραγωγή ξυλείας συνδυάζονταν με την παρουσία σημαντικών ελληνικών εφοπλιστικών και εμπορικών οίκων."
+        },
+        "examQuestion": {
+          "before": "Ποια φυσικά διαθέσιμα αξιοποιούσε η οικονομία του Πόντου;",
+          "after": "Ποιες οικονομικές δραστηριότητες αναπτύχθηκαν στην Κερασούντα;"
+        }
+      }
+    },
+    {
+      "id": 93,
+      "sectionCode": "T-D2",
+      "sourcePages": "249–252",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "μητροπολίτης Χρύσανθος",
+      "status": "revised",
+      "reason": "Συγκεκριμένη διπλωματική συνεισφορά του Χρυσάνθου.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Χρύσανθος ανέλαβε σημαντικό πολιτικό και διπλωματικό ρόλο στην προώθηση των διεκδικήσεων του ποντιακού ελληνισμού κατά και μετά τον Α΄ Παγκόσμιο πόλεμο.",
+          "after": "Ο Χρύσανθος προώθησε τις ποντιακές διεκδικήσεις με ενημέρωση πολιτικών στη Συνδιάσκεψη Ειρήνης. Έπειτα από συνάντησή του με τον Βενιζέλο εξασφάλισε τη στήριξη της ελληνικής κυβέρνησης για τη σχετική προσπάθεια."
+        }
+      }
+    },
+    {
+      "id": 106,
+      "sectionCode": "T-D2",
+      "sourcePages": "249–252",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Κωνσταντίνος Κωνσταντινίδης",
+      "status": "revised",
+      "reason": "Προσθήκη της δράσης στο συνέδριο της Μασσαλίας.",
+      "changes": {
+        "explanation": {
+          "before": "Ο Κωνσταντινίδης εργάστηκε για τη διεθνή προβολή της ποντιακής υπόθεσης και την οργάνωση του ποντιακού κινήματος στη διασπορά.",
+          "after": "Από τη Μασσαλία ενημέρωνε τις συμμαχικές δυνάμεις με υπομνήματα και πρόβαλλε τη διεκδίκηση της ποντιακής δημοκρατίας. Πρωτοστάτησε στο Πανποντιακό Συνέδριο του 1918."
+        }
+      }
+    },
+    {
+      "id": 107,
+      "sectionCode": "T-D2",
+      "sourcePages": "249–252",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "αυτόνομη Ποντιακή Δημοκρατία",
+      "status": "retained",
+      "reason": "Διατήρηση του ανεκπλήρωτου πολιτικού στόχου και της σύνδεσης με την αυτοδιάθεση.",
+      "changes": {}
+    },
+    {
+      "id": 134,
+      "sectionCode": "T-D2",
+      "sourcePages": "249–252",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Γερμανός Καραβαγγέλης",
+      "status": "retained",
+      "reason": "Επιβεβαιώνεται η μητρόπολη και ο ρόλος του Καραβαγγέλη.",
+      "changes": {}
+    },
+    {
+      "id": 135,
+      "sectionCode": "T-D2",
+      "sourcePages": "249–252",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Πανποντιακό Συνέδριο",
+      "status": "revised",
+      "reason": "Σαφής χρονολογία, τόπος και πολιτικός προσανατολισμός.",
+      "changes": {
+        "explanation": {
+          "before": "Το συνέδριο αποτέλεσε έκφραση της συλλογικής διεκδίκησης ποντιακής αυτοδιάθεσης και της προσπάθειας διεθνοποίησης του ζητήματος.",
+          "after": "Στο πρώτο παγκόσμιο Πανποντιακό Συνέδριο της Μασσαλίας το 1918 ο Κωνσταντινίδης ζήτησε, με τηλεγράφημα προς τον Τρότσκι, ρωσική υποστήριξη του κινήματος για την ποντιακή δημοκρατία."
+        }
+      }
+    },
+    {
+      "id": 136,
+      "sectionCode": "T-D2",
+      "sourcePages": "249–252",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Συνέδριο Ειρήνης στο Παρίσι",
+      "status": "revised",
+      "reason": "Παρουσιάζεται και η μεταγενέστερη μεταβολή της στάσης Βενιζέλου.",
+      "changes": {
+        "explanation": {
+          "before": "Στο πλαίσιο των διαπραγματεύσεων η ελληνική κυβέρνηση δεν συμπεριέλαβε τον Πόντο στις εδαφικές της διεκδικήσεις, γεγονός που προκάλεσε αντιδράσεις των Ποντίων.",
+          "after": "Ο Βενιζέλος αρχικά δεν περιέλαβε τον Πόντο στις ελληνικές εδαφικές διεκδικήσεις και συμφώνησε στην προοπτική σύνδεσής του με την Αρμενική Δημοκρατία. Έπειτα από ενημέρωση από τον Χρύσανθο υποστήριξε τις προσπάθειες διεθνούς προβολής των Ποντίων."
+        }
+      }
+    },
+    {
+      "id": 137,
+      "sectionCode": "T-D2",
+      "sourcePages": "249–252",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "Αρμενική Δημοκρατία",
+      "status": "revised",
+      "reason": "Διευκρινίζονται οι αντιδράσεις και οι διαπραγματεύσεις.",
+      "changes": {
+        "explanation": {
+          "before": "Κατά τις διαπραγματεύσεις ο Βενιζέλος υποστήριξε την παραχώρηση του Πόντου στην υπό διαμόρφωση Αρμενική Δημοκρατία, σε αντίθεση με τις προσδοκίες για αυτονομία.",
+          "after": "Η αρχική συμφωνία του Βενιζέλου για παραχώρηση του Πόντου στην υπό ίδρυση Αρμενική Δημοκρατία προκάλεσε αντιδράσεις στους Ποντίους. Αργότερα ο Χρύσανθος διαπραγματεύθηκε μια πιθανή συνομοσπονδία με Αρμενίους και μουσουλμάνους του Πόντου."
+        }
+      }
+    },
+    {
+      "id": 108,
+      "sectionCode": "T-D3",
+      "sourcePages": "253–254",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "γενοκτονία των Ελλήνων του Πόντου",
+      "status": "retained",
+      "reason": "Διατηρείται η ιστορική ονομασία της σχολικής υποενότητας και παρουσιάζονται οι ευρύτερες συνέπειες.",
+      "changes": {}
+    },
+    {
+      "id": 139,
+      "sectionCode": "T-D3",
+      "sourcePages": "253–254",
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index5_4.html",
+      "answer": "αναγκαστική εκτόπιση",
+      "status": "retained",
+      "reason": "Ορθός ο προσδιορισμός του εκτοπισμού και της προσφυγιάς.",
+      "changes": {}
+    }
+  ],
+  "added": [
+    {
+      "id": 151,
+      "chapter": "Αγροτική οικονομία και αστικοποίηση",
+      "section": "Γ5. Η οικονομική ζωή κατά την περίοδο 1922–1936",
+      "sectionCode": "O-C5",
+      "type": "Όρος",
+      "difficulty": "medium",
+      "answer": "αποκατάσταση των προσφύγων",
+      "hint1": "Το κεντρικό οικονομικό και κοινωνικό πρόβλημα μετά την καταστροφή του 1922.",
+      "hint2": "Για την αντιμετώπισή του αξιοποιήθηκαν οι μουσουλμανικές περιουσίες και η εξωτερική βοήθεια.",
+      "explanation": "Η μαζική άφιξη προσφύγων κατέστησε επείγουσα την αντιμετώπιση των υγειονομικών, στεγαστικών και οικονομικών αναγκών. Το κράτος αξιοποίησε τις διαθέσιμες μουσουλμανικές περιουσίες και την οικονομική συνδρομή από το εξωτερικό.",
+      "examType": "Όρος / σύντομη ανάπτυξη",
+      "examQuestion": "Πώς επηρέασε την ελληνική οικονομία και διοίκηση το προσφυγικό πρόβλημα μετά το 1922;",
+      "exam2027": true,
+      "source": "Μαργαρίτης κ.ά., Θέματα Νεοελληνικής Ιστορίας, βιβλίο μαθητή, ΙΤΥΕ «Διόφαντος» (ψηφιακή έκδοση V2)",
+      "sourcePages": "51–52",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/d/8547/2536/22-0163-02_V2_Themata-Neoellinikis-Istorias_G-Lykeiou-AnthrSp_Vivlio-Mathiti.pdf#page=51",
+      "aliases": [
+        "προσφυγική αποκατάσταση"
+      ],
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index1_4.html"
+    },
+    {
+      "id": 152,
+      "chapter": "Πολιτικά κόμματα",
+      "section": "Α2. Η διαμόρφωση νέων δεδομένων κατά την Επανάσταση",
+      "sectionCode": "P-A2",
+      "type": "Πρόσωπο",
+      "difficulty": "medium",
+      "answer": "Δημήτριος Υψηλάντης",
+      "hint1": "Πληρεξούσιος του αδελφού του Αλεξάνδρου, Γενικού Επιτρόπου της Φιλικής Εταιρείας.",
+      "hint2": "Πρότεινε συγκεντρωτικό σύστημα διοίκησης της επαναστατημένης Πελοποννήσου.",
+      "explanation": "Η πρότασή του για ενιαία διοίκηση προκάλεσε αντιδράσεις προκρίτων που διέθεταν ήδη τοπικά διοικητικά όργανα. Η σύγκρουση για τη διαχείριση της εξουσίας και τη μορφή του υπό συγκρότηση κράτους συνέβαλε στην εμφάνιση των πρώτων παρατάξεων.",
+      "examType": "Πρόσωπο και ιστορικό πλαίσιο",
+      "examQuestion": "Ποιο ήταν το αντικείμενο της αντιπαράθεσης του Δημητρίου Υψηλάντη με τους προκρίτους;",
+      "exam2027": true,
+      "source": "Μαργαρίτης κ.ά., Θέματα Νεοελληνικής Ιστορίας, βιβλίο μαθητή, ΙΤΥΕ «Διόφαντος» (ψηφιακή έκδοση V2)",
+      "sourcePages": "60–64",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/d/8547/2536/22-0163-02_V2_Themata-Neoellinikis-Istorias_G-Lykeiou-AnthrSp_Vivlio-Mathiti.pdf#page=60",
+      "aliases": [],
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html"
+    },
+    {
+      "id": 153,
+      "chapter": "Πολιτικά κόμματα",
+      "section": "Α4. Τα κόμματα ως εκφραστές του πνεύματος της εποχής",
+      "sectionCode": "P-A4",
+      "type": "Όρος",
+      "difficulty": "medium",
+      "answer": "κρατική παρέμβαση",
+      "hint1": "Κοινή επιδίωξη των τριών πρώτων ελληνικών κομμάτων ως προς την οικονομία.",
+      "hint2": "Η καταστροφή από τον Αγώνα καθιστούσε αναγκαία τη συμμετοχή του κράτους στην κατασκευή έργων υποδομής.",
+      "explanation": "Παρά τις πολιτικές και ιδεολογικές διαφορές τους, τα τρία κόμματα συμφωνούσαν σε σημαντικό βαθμό στην οικονομική πολιτική. Οι μεγάλες υλικές καταστροφές του πολέμου επέβαλλαν την ενεργό συμβολή του κράτους στην ανασυγκρότηση.",
+      "examType": "Όρος / σύντομη ανάπτυξη",
+      "examQuestion": "Σε ποιον τομέα συνέκλιναν οι απόψεις των τριών πρώτων ελληνικών κομμάτων και γιατί;",
+      "exam2027": true,
+      "source": "Μαργαρίτης κ.ά., Θέματα Νεοελληνικής Ιστορίας, βιβλίο μαθητή, ΙΤΥΕ «Διόφαντος» (ψηφιακή έκδοση V2)",
+      "sourcePages": "68–69",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/d/8547/2536/22-0163-02_V2_Themata-Neoellinikis-Istorias_G-Lykeiou-AnthrSp_Vivlio-Mathiti.pdf#page=68",
+      "aliases": [],
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_2.html"
+    },
+    {
+      "id": 154,
+      "chapter": "Πολιτικά κόμματα",
+      "section": "Β2. Η παρακμή των «ξενικών» κομμάτων κατά την περίοδο της συνταγματικής μοναρχίας",
+      "sectionCode": "P-B2",
+      "type": "Γεγονός",
+      "difficulty": "medium",
+      "answer": "Κριμαϊκός πόλεμος",
+      "hint1": "Διεθνής σύγκρουση της δεκαετίας του 1850 που επηρέασε την αξιοπιστία των ξενικών κομμάτων.",
+      "hint2": "Ο αποκλεισμός της Ελλάδας από την Αγγλία και τη Γαλλία και η ήττα της Ρωσίας επιτάχυναν την παρακμή τους.",
+      "explanation": "Η στάση της Αγγλίας και της Γαλλίας έναντι της Ελλάδας αποδυνάμωσε την εμπιστοσύνη προς τα αντίστοιχα κόμματα. Η ήττα της Ρωσίας συνέβαλε και στην παρακμή του ρωσικού κόμματος.",
+      "examType": "Ιστορική ανάπτυξη",
+      "examQuestion": "Πώς επηρέασε ο Κριμαϊκός πόλεμος την πορεία των τριών πρώτων ελληνικών κομμάτων;",
+      "exam2027": true,
+      "source": "Μαργαρίτης κ.ά., Θέματα Νεοελληνικής Ιστορίας, βιβλίο μαθητή, ΙΤΥΕ «Διόφαντος» (ψηφιακή έκδοση V2)",
+      "sourcePages": "73–75",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/d/8547/2536/22-0163-02_V2_Themata-Neoellinikis-Istorias_G-Lykeiou-AnthrSp_Vivlio-Mathiti.pdf#page=73",
+      "aliases": [],
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index2_3.html"
+    },
+    {
+      "id": 155,
+      "chapter": "Προσφυγικό ζήτημα",
+      "section": "19ος αι. – Εισαγωγή",
+      "sectionCode": "R-19I",
+      "type": "Όρος",
+      "difficulty": "easy",
+      "answer": "προσφυγικό ζήτημα",
+      "hint1": "Ζήτημα που δημιουργήθηκε με τις ομαδικές μετακινήσεις ελληνικών πληθυσμών κατά την Επανάσταση του 1821.",
+      "hint2": "Αφορούσε μεταξύ άλλων την περίθαλψη και την εγκατάσταση πληθυσμών από τη Μικρά Ασία, τον ηπειρωτικό χώρο και το Αιγαίο.",
+      "explanation": "Οι μετακινήσεις πληθυσμών προς τις επαναστατημένες περιοχές αποτέλεσαν την αφετηρία του ζητήματος. Επηρέασαν τη δημογραφική διαμόρφωση και συνέβαλαν στην πολιτιστική αλληλεπίδραση και στη συγκρότηση του νέου κράτους.",
+      "examType": "Όρος / σύντομη ανάπτυξη",
+      "examQuestion": "Ποια ήταν η αφετηρία και η σημασία των προσφυγικών μετακινήσεων κατά την Ελληνική Επανάσταση;",
+      "exam2027": true,
+      "source": "Μαργαρίτης κ.ά., Θέματα Νεοελληνικής Ιστορίας, βιβλίο μαθητή, ΙΤΥΕ «Διόφαντος» (ψηφιακή έκδοση V2)",
+      "sourcePages": "116",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/d/8547/2536/22-0163-02_V2_Themata-Neoellinikis-Istorias_G-Lykeiou-AnthrSp_Vivlio-Mathiti.pdf#page=116",
+      "aliases": [],
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_1.html"
+    },
+    {
+      "id": 156,
+      "chapter": "Προσφυγικό ζήτημα",
+      "section": "19ος αι. – Δ1. Θεσσαλία, Ήπειρος, Μακεδονία",
+      "sectionCode": "R-D1",
+      "type": "Τόπος",
+      "difficulty": "hard",
+      "answer": "Ανίβιτσα",
+      "hint1": "Χωριό της Φθιώτιδας στο οποίο ιδρύθηκε προσφυγικός συνοικισμός.",
+      "hint2": "Ο συνοικισμός προοριζόταν για την αποκατάσταση προσφύγων του 1854.",
+      "explanation": "Η αποτυχία αλυτρωτικών κινημάτων σε επαρχίες υπό οθωμανική κυριαρχία και οι διεθνείς εντάσεις γύρω από τον Κριμαϊκό πόλεμο προκάλεσαν προσφυγικές μετακινήσεις. Για την αποκατάσταση των προσφύγων του 1854 ιδρύθηκε συνοικισμός στην Ανίβιτσα.",
+      "examType": "Ιστορικός τόπος",
+      "examQuestion": "Ποια μέτρα ελήφθησαν για την αποκατάσταση των προσφύγων του 1854;",
+      "exam2027": true,
+      "source": "Μαργαρίτης κ.ά., Θέματα Νεοελληνικής Ιστορίας, βιβλίο μαθητή, ΙΤΥΕ «Διόφαντος» (ψηφιακή έκδοση V2)",
+      "sourcePages": "134–135",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/d/8547/2536/22-0163-02_V2_Themata-Neoellinikis-Istorias_G-Lykeiou-AnthrSp_Vivlio-Mathiti.pdf#page=134",
+      "aliases": [],
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_5.html"
+    },
+    {
+      "id": 157,
+      "chapter": "Προσφυγικό ζήτημα",
+      "section": "20ός αι. – Εισαγωγή",
+      "sectionCode": "R-20I",
+      "type": "Τόπος",
+      "difficulty": "medium",
+      "answer": "Ανατολική Ρωμυλία",
+      "hint1": "Περιοχή της Βουλγαρίας με σημαντική ελληνική παρουσία στις αρχές του 20ού αιώνα.",
+      "hint2": "Οι Έλληνες κάτοικοί της συγκαταλέγονταν στους πρώτους που κατέφυγαν μαζικά στην Ελλάδα το 1906.",
+      "explanation": "Οι διώξεις του ελληνικού στοιχείου στη Βουλγαρία το 1906 συνδέονταν με τον ελληνοβουλγαρικό ανταγωνισμό για τη Μακεδονία. Η μαζική άφιξη προσφύγων επέβαλε συστηματικότερη κρατική μέριμνα.",
+      "examType": "Ιστορικός τόπος",
+      "examQuestion": "Ποια αίτια είχαν οι πρώτες μαζικές προσφυγικές μετακινήσεις προς την Ελλάδα κατά τον 20ό αιώνα;",
+      "exam2027": true,
+      "source": "Μαργαρίτης κ.ά., Θέματα Νεοελληνικής Ιστορίας, βιβλίο μαθητή, ΙΤΥΕ «Διόφαντος» (ψηφιακή έκδοση V2)",
+      "sourcePages": "137",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/d/8547/2536/22-0163-02_V2_Themata-Neoellinikis-Istorias_G-Lykeiou-AnthrSp_Vivlio-Mathiti.pdf#page=137",
+      "aliases": [],
+      "sourceHtml": "https://ebooks.edu.gr/ebooks/v/html/8547/2758/Themata-Neoellinikis-Istorias_G-Lykeiou_html-apli/index3_6.html"
+    }
+  ]
+}
