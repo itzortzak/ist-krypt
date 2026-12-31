@@ -17,10 +17,10 @@ function harness(blocked=false){
   ctx.sample=bank[0];ctx.bank=bank; run('puzzles=bank;currentPuzzle=sample;renderPuzzle()');
   return {run,element,data};
 }
-test('bank retains all original IDs and has 150 usable reviewed entries',()=>{
- assert.equal(bank.length,150);
- assert.equal(new Set(bank.map(p=>p.id)).size,150);
- for(let id=1;id<=108;id++) assert.ok(bank.some(p=>p.id===id));
+test('bank retains all original IDs and has 157 usable reviewed entries',()=>{
+ assert.equal(bank.length,157);
+ assert.equal(new Set(bank.map(p=>p.id)).size,157);
+ for(let id=1;id<=157;id++) assert.ok(bank.some(p=>p.id===id));
  for(const p of bank) assert.ok(p.answer && p.chapter && p.hint1 && p.explanation);
 });
 test('blank answer is not counted; repeated correct submission counts once',()=>{
@@ -47,7 +47,7 @@ test('progress persists when storage is available',()=>{
 });
 
 test('school references, scope flags and original prompts exist on all records',()=>{
-  assert.equal(bank.filter(p=>p.exam2027).length,138);
+  assert.equal(bank.filter(p=>p.exam2027).length,145);
   assert.equal(bank.filter(p=>!p.exam2027).length,12);
   for(const p of bank){
     assert.match(p.sourceUrl,/^https:\/\/ebooks\.edu\.gr\/.*\.pdf#page=\d+$/);
@@ -62,10 +62,10 @@ test('school references, scope flags and original prompts exist on all records',
 test('scope and dependent chapter filters include only matching puzzles',()=>{
   const h=harness();
   h.element('scopeFilter').value='exam2027';
-  assert.equal(h.run('filteredPuzzles().length'),138);
+  assert.equal(h.run('filteredPuzzles().length'),145);
   assert.ok(h.run('filteredPuzzles().every(p=>p.exam2027)'));
   h.element('scopeFilter').value='all';
-  assert.equal(h.run('filteredPuzzles().length'),150);
+  assert.equal(h.run('filteredPuzzles().length'),157);
   h.element('chapterFilter').value='Κρητικό ζήτημα';
   h.run('populateFilters()');
   assert.equal(h.run('filteredPuzzles().length'),26);
@@ -91,6 +91,8 @@ test('cipher encodes accent variants consistently and never exposes accented ori
 });
 test('school spelling and listed variants are valid; unrelated answers rejected',()=>{
   const h=harness();
+  assert.equal(bank.find(p=>p.id===4).answer,'κολίγοι');
+  assert.ok(bank.find(p=>p.id===4).aliases.includes('κολλίγοι'));
   h.run('currentPuzzle=bank.find(p=>p.id===4);renderPuzzle()');
   h.element('answerInput').value='κολίγοι';
   h.run('checkAnswer()');
@@ -112,13 +114,29 @@ test('reveal advances one letter, ignoring spaces and diacritics',()=>{
 });
 test('all canonical solutions can be submitted and school references are rendered',()=>{
   const h=harness();
-  for(let id=1;id<=150;id++){
+  for(let id=1;id<=157;id++){
     h.run('currentPuzzle=bank.find(p=>p.id==='+id+');renderPuzzle()');
     h.element('answerInput').value=bank.find(p=>p.id===id).answer;
     h.run('checkAnswer()');
     assert.equal(h.run('puzzleSolved'),true);
     assert.match(h.element('quotePanel').innerHTML,/σ\. /);
   }
-  assert.equal(h.run('loadStats().correct'),150);
+  assert.equal(h.run('loadStats().correct'),157);
   assert.equal(h.run('loadStats().wrong'),0);
+});
+
+// The curriculum codes below are enumerated from decision 90176/Δ2, pp. 9–10.
+test('all 69 numbered exam sections and both refugee introductions are represented',()=>{
+ const codes=(prefix,letter,n)=>Array.from({length:n},(_,i)=>prefix+'-'+letter+(i+1));
+ const required=[...codes('O','A',2),...codes('O','B',10),...codes('O','C',9),...codes('P','A',4),...codes('P','B',4),...codes('P','C',3),...codes('P','D',5),...codes('P','E',2),'R-19I',...codes('R','A',4),...codes('R','C',2),...codes('R','D',2),'R-20I',...codes('R','20B',3),...codes('R','20C',3),...codes('R','20D',2),...codes('R','20E',2),...codes('K','E',9),...codes('T','D',3)];
+ assert.equal(required.length,71);
+ assert.deepEqual([...new Set(bank.filter(p=>p.exam2027).map(p=>p.sectionCode))].sort(),required.sort());
+ assert.equal(new Set(bank.map(p=>p.sectionCode)).size,80);
+});
+test('corrected school names and lexical distinctions are recognised',()=>{
+ const h=harness();
+ assert.equal(bank.find(p=>p.id===65).answer,'Νιέζιν');
+ assert.ok(h.run('acceptsAnswer(bank.find(p=>p.id===65),normalizeText("Νίζιν"))'));
+ assert.ok(h.run('acceptsAnswer(bank.find(p=>p.id===59),normalizeText("φουντουκιά"))'));
+ assert.equal(h.run('acceptsAnswer(bank.find(p=>p.id===59),normalizeText("φουντούκι"))'),false);
 });

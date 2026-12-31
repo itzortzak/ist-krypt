@@ -181,7 +181,7 @@ function checkAnswer(){
     }
   } else {
     stats.wrong += 1; saveStats(stats); updateStatsUI();
-    document.getElementById("feedback").innerHTML = `<div class="feedback err"><strong>Όχι ακόμη.</strong> Δοκίμασε ξανά ή πάτησε μία υπόδειξη.</div>`;
+    document.getElementById("feedback").innerHTML = `<div class="feedback err"><strong>Όχι ακόμη.</strong> Δοκίμασε ξανά ή χρησιμοποίησε μία υπόδειξη.</div>`;
   }
 }
 function showHint(level){

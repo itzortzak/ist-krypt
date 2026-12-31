@@ -43,6 +43,15 @@ const server = http.createServer((req,res)=>{
    page.once('dialog',d=>d.accept());
    await page.locator('#resetBtn').click();
    assert.equal(await page.locator('#stat-correct').textContent(),'0');
+   // The new introductory section must be reachable and solvable in both viewport sizes.
+   const added=bank.find(p=>p.id===157);
+   await page.locator('#chapterFilter').selectOption({label:added.chapter});
+   await page.locator('#sectionFilter').selectOption({label:added.section});
+   assert.match(await page.locator('#poolCount').textContent(),/^1 διαθέσιμα/);
+   await page.locator('#answerInput').fill(added.answer);
+   await page.locator('#checkBtn').click();
+   assert.equal(await page.locator('#stat-correct').textContent(),'1');
+   assert.match(await page.locator('#quotePanel').innerHTML(),/137/);
    assert.deepEqual(errors,[]);
    console.log(name,viewport.width,'PASS');
    await context.close();
