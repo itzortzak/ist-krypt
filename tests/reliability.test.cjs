@@ -91,6 +91,8 @@ test('cipher encodes accent variants consistently and never exposes accented ori
 });
 test('school spelling and listed variants are valid; unrelated answers rejected',()=>{
   const h=harness();
+  assert.equal(bank.find(p=>p.id===4).answer,'κολίγοι');
+  assert.ok(bank.find(p=>p.id===4).aliases.includes('κολλίγοι'));
   h.run('currentPuzzle=bank.find(p=>p.id===4);renderPuzzle()');
   h.element('answerInput').value='κολίγοι';
   h.run('checkAnswer()');
